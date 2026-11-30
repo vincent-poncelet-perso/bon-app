@@ -394,3 +394,172 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 4. Pour le parent, la planification des repas est-elle un objectif utilisateur central, ou seulement un prolongement de la recherche et de la réutilisation d’une recette ?
 5. Pour la personne qui cuisine, la progression doit-elle être reprise après une interruption, ou le besoin se limite-t-il au suivi des étapes et au retour à l’étape précédente ?
 
+## User Story Map — proposition de parcours MVP
+
+Cette carte organise les tâches décrites ci-dessus sans transformer les intentions documentées en besoins validés. Les profils, activités et tâches sont repris des parcours précédents; aucun identifiant de tâche n’est fourni dans la source. Les tranches et le choix du MVP ci-dessous sont des propositions à valider.
+
+Les quatre parcours restent séparés : leurs activités ne forment pas une séquence commune. Le MVP proposé cible le parcours 3, car les tâches principales fournies permettent d’esquisser le chemin le plus direct, sous réserve des points à valider indiqués après les tableaux.
+
+### Parcours 1 — Transmettre les recettes et le savoir-faire familial
+
+| Tranche | Rassembler une recette familiale dans un espace durable | Documenter l’histoire et le savoir-faire associés à la recette | Transmettre la recette à ses proches | Faire évoluer la recette en famille |
+|---|---|---|---|---|
+| **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
+| **Version suivante** | Photographier une vieille recette manuscrite.<br>Valider les ingrédients et les étapes détectés.<br>Conserver la recette dans l’espace familial. *(Hypothèse à valider.)* | Ajouter une anecdote sur sa mère. | Partager la recette dans l’espace familial. | Proposer une variante sans gluten. |
+| **Plus tard** | Importer une photo reçue par WhatsApp.<br>Corriger les éléments OCR incorrects.<br>Reprendre la capture si la recette reste illisible. *(Hypothèse à valider.)* | Ajouter une note personnelle.<br>Ajouter une photo à la recette.<br>Ajouter une note vocale à la recette.<br>Omettre l’anecdote.<br>Retirer ou corriger une anecdote déjà associée à la recette. *(Hypothèse à valider.)* | Partager la recette dans un groupe privé.<br>Partager la recette au moyen d’un lien privé avec expiration.<br>Révoquer un partage devenu indésirable.<br>Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* | Créer une variante saisonnière.<br>Consulter l’historique des modifications. *(Hypothèse à valider.)* |
+
+### Parcours 2 — Retrouver des recettes pour organiser les repas
+
+| Tranche | Rassembler ses recettes dans un espace commun | Organiser les recettes pour préparer les repas | Retrouver une recette adaptée au besoin du moment | Planifier un repas à partir d’une recette |
+|---|---|---|---|---|
+| **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
+| **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient. | Ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
+| **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables. *(Hypothèse à valider.)* | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné. *(Hypothèse à valider.)* | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.<br>Modifier les critères après une recherche sans résultat. *(Hypothèse à valider.)* | — Aucune variante ni récupération décrite dans la source. |
+
+### Parcours 3 — Créer, faire évoluer et partager ses recettes
+
+| Tranche | Créer et faire évoluer ses recettes | Retrouver une recette selon les ingrédients disponibles | Partager certaines recettes avec son groupe |
+|---|---|---|---|
+| **MVP proposé** | Voir les tâches retenues dans « Parcours minimum cohérent ». | Voir les tâches retenues dans « Parcours minimum cohérent ». | Voir les tâches retenues dans « Parcours minimum cohérent ». |
+| **Version suivante** | — | — | — |
+| **Plus tard** | Corriger une recette ou une variante mal saisie. *(Hypothèse à valider.)* | Rechercher une recette selon la saison.<br>Rechercher une recette selon une variante.<br>Élargir les critères après une recherche sans résultat. *(Hypothèse à valider.)* | Partager une recette dans un groupe privé.<br>Partager une recette au moyen d’un lien privé avec expiration.<br>Révoquer le partage d’une recette.<br>Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* |
+
+### Parcours 4 — Garder le fil pendant la préparation
+
+| Tranche | Suivre les étapes en gardant le fil de la préparation |
+|---|---|
+| **MVP proposé** | — Hors du MVP proposé |
+| **Version suivante** | Consulter les ustensiles nécessaires avant de commencer.<br>Suivre une étape à la fois.<br>Utiliser une minuterie pendant la cuisson ou le repos. |
+| **Plus tard** | Demander vocalement l’étape suivante.<br>Indiquer le nombre de portions souhaité. *(Hypothèse à valider.)*<br>Revenir vocalement à l’étape précédente.<br>Relire la recette lorsque la progression est perdue.<br>Reprendre directement à l’étape en cours après une interruption. *(Hypothèse à valider.)* |
+
+## Parcours minimum cohérent
+
+Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager ses recettes**, déjà proposé comme périmètre MVP dans cette carte. Ce choix reste à valider : les quatre parcours décrivent des objectifs distincts et ne peuvent pas être combinés en un seul chemin sans décision supplémentaire. Aucun identifiant de tâche n’est fourni.
+
+- **Utilisateur :** cuisinier amateur qui expérimente et partage ses recettes (Sophie).
+- **Déclencheur décrit :** l’envie d’expérimenter ou de créer des variantes saisonnières. Le déclencheur concret n’est pas précisé.
+- **Résultat attendu :** les recettes et variantes sont conservées et retrouvables; certaines sont partagées avec son groupe d’amis.
+- **Contrainte documentée à confirmer pour ce parcours :** le partage est décrit comme contrôlé et révocable. La source ne précise pas si cette contrainte s’applique comme condition non négociable à cette tranche.
+
+**Parcours candidat en une ligne :** envie d’expérimenter → Ajouter une recette manuellement → Créer une variante saisonnière → Rechercher une recette selon les ingrédients disponibles → Partager une recette avec son groupe d’amis → recette retrouvée et accessible aux amis.
+
+La carte source précise que ces activités ne constituent pas nécessairement une séquence. Ce chemin est donc une proposition à vérifier, pas un enchaînement établi. En l’état, la complétude de bout en bout n’est **pas démontrable** : après la recherche, la façon dont Sophie choisit la recette à partager n’est pas décrite. Le parcours se bloque à la transition entre les résultats de recherche et le partage. Aucune tâche n’est ajoutée pour combler ce manque.
+
+| Tâche | Décision | Justification |
+|---|---|---|
+| Ajouter une recette manuellement. | **Retenir** | Sans recette créée, Sophie ne peut pas faire évoluer sa création, la retrouver ni la partager dans le parcours décrit. |
+| Créer une variante saisonnière. | **Retenir** | Le résultat attendu inclut les variantes. Sans cette tâche, le parcours ne couvre que la création de recettes, pas leur évolution. Le lien entre l’original et la variante reste à clarifier. |
+| Rechercher une recette selon les ingrédients disponibles. | **Retenir** | C’est la tâche principale fournie pour retrouver une recette selon le besoin décrit. |
+| Partager une recette avec son groupe d’amis. | **Retenir** | Sans partage, le résultat « certaines sont partagées avec son groupe » n’est pas atteint. La sélection de la recette à partager n’est pas détaillée et bloque la démonstration du passage recherche → partage. |
+| Rechercher une recette selon la saison. | **Reporter** | C’est une variante de recherche; elle n’est pas nécessaire au chemin principal selon les ingrédients disponibles. |
+| Rechercher une recette selon une variante. | **À clarifier** | À retenir seulement si « retrouver les variantes » exige un critère de recherche dédié. Le résultat attendu ne précise pas comment une variante doit être retrouvée. |
+| Corriger une recette ou une variante mal saisie. *(Hypothèse à valider.)* | **À clarifier** | Pas nécessaire au chemin nominal, mais aucun moyen de reprise n’est décrit en cas d’erreur de saisie. |
+| Élargir les critères après une recherche sans résultat. *(Hypothèse à valider.)* | **À clarifier** | Une recherche sans résultat peut interrompre le parcours; la récupération proposée n’est pas documentée comme besoin validé. |
+| Partager une recette dans un groupe privé. | **Reporter** | Variante de partage; le partage avec le groupe d’amis suffit au chemin nominal proposé, sous réserve que la contrainte de contrôle soit satisfaite. |
+| Partager une recette au moyen d’un lien privé avec expiration. | **Reporter** | Autre variante de partage; elle n’est pas nécessaire si le partage au groupe permet d’atteindre le résultat attendu. |
+| Révoquer le partage d’une recette. | **À clarifier** | La vision décrit un partage révocable. Valider si cette contrainte s’applique obligatoirement avant de reporter cette tâche. |
+| Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* | **À clarifier** | Une erreur de partage peut interrompre le parcours sans reprise décrite; le besoin de relance n’est pas validé. |
+
+**Scénario de vérification proposé :** Étant donné que Sophie a ajouté une recette manuellement et créé une variante saisonnière, quand elle recherche une recette selon les ingrédients disponibles puis partage une recette avec son groupe d’amis, alors une recette correspondante est retrouvée et la recette partagée est accessible à ce groupe. Ce scénario ne valide pas à lui seul la façon de choisir le résultat à partager ni la distinction entre original et variante.
+
+**Points à valider avant de retenir ce parcours :**
+
+- Confirmer que le parcours de Sophie est bien celui à minimiser parmi les quatre parcours distincts.
+- Préciser le déclencheur concret et confirmer que l’ordre proposé correspond à l’usage visé.
+- Décrire comment l’utilisateur passe des résultats de recherche à la recette qu’il partage, sans présumer d’une tâche absente de la carte.
+- Confirmer comment la recette d’origine et ses variantes sont distinguées, et si une variante doit pouvoir être retrouvée par une recherche dédiée.
+- Confirmer si le partage contrôlé et révocable est une contrainte non négociable pour ce parcours.
+- Décider si les erreurs de saisie, les recherches sans résultat et les échecs de partage doivent pouvoir être récupérés dans ce chemin minimal.
+
+## Découpage des versions
+
+Ce découpage est une **proposition**, limitée au parcours minimum cohérent de Sophie. Les parcours 1, 2 et 4 ont des objectifs distincts : leurs tâches ne sont pas classées dans les versions ci-dessous et ne sont pas déclarées hors périmètre produit. La source ne désigne explicitement aucun élément comme hors périmètre; les options placées en versions ultérieures sont reportées, pas exclues.
+
+La carte ne fournit aucun identifiant de tâche, aucun retour utilisateur ni résultat de pilote, aucune hypothèse de MVP formulée explicitement, et aucune contrainte explicitement déclarée non négociable. Les tâches marquées « Hypothèse à valider » restent des propositions, même lorsqu’elles sont envisagées pour couvrir une erreur bloquante.
+
+| ID et tâche | Tranche proposée | Justification | Dépendance | Condition de réexamen, si applicable |
+|---|---|---|---|---|
+| ID absent — Ajouter une recette manuellement. | **MVP proposé** | Sans recette créée, Sophie ne peut pas faire évoluer sa création, la retrouver ni la partager. | Aucune autre tâche du parcours n’est indiquée comme préalable. | Reconsidérer si le pilote montre que l’entrée manuelle ne correspond pas au déclencheur réel. |
+| ID absent — Créer une variante saisonnière. | **MVP proposé** | Le résultat attendu inclut les variantes; sans cette tâche, le parcours ne couvre pas leur création. | Une recette doit être disponible. Le lien entre l’original et la variante reste à préciser. | Reconsidérer si le pilote invalide l’intérêt de créer des variantes pour cet utilisateur. |
+| ID absent — Rechercher une recette selon les ingrédients disponibles. | **MVP proposé** | C’est la tâche principale fournie pour retrouver une recette adaptée aux ingrédients disponibles. | La recette doit avoir été créée et conservée; la recherche doit pouvoir accéder aux variantes si elles font partie du résultat attendu. | Reconsidérer si le pilote montre que ce critère ne permet pas de retrouver la recette recherchée. |
+| ID absent — Partager une recette avec son groupe d’amis. | **MVP proposé, bloqué à clarifier** | Sans partage, le résultat de transmission au groupe n’est pas atteint. La tâche de sélection d’une recette après la recherche n’est pas décrite; le parcours complet n’est donc pas démontré. | Dépend de la recherche et d’une sélection dont le fonctionnement manque dans la carte. Ne pas traiter cette dépendance comme résolue sans validation. | Confirmer si la sélection fait partie de cette tâche existante. Sinon, le découpage MVP reste bloqué jusqu’à validation de l’étape manquante. |
+| ID absent — Corriger une recette ou une variante mal saisie. *(Hypothèse à valider.)* | **MVP proposé pour la reprise d’erreur, à confirmer** | Une erreur de saisie peut empêcher de retrouver ou partager une recette exploitable; la carte ne décrit pas d’autre reprise. | Suppose qu’une recette ou une variante a été saisie; comportement de correction non spécifié. | Confirmer au pilote que ce type d’erreur bloque le parcours et que la correction est la reprise attendue. |
+| ID absent — Élargir les critères après une recherche sans résultat. *(Hypothèse à valider.)* | **MVP proposé pour la reprise d’erreur, à confirmer** | Sans résultat, la tâche de recherche n’atteint pas l’objectif; c’est la seule piste de reprise déjà inscrite dans la carte. | Dépend d’une recherche sans résultat. La tâche ne garantit pas qu’un résultat sera trouvé. | Confirmer au pilote que l’absence de résultat survient et que l’élargissement aide à poursuivre. |
+| ID absent — Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* | **MVP proposé pour la reprise d’erreur, à confirmer** | Un partage échoué empêche l’accès du groupe au résultat attendu; aucun autre traitement n’est décrit. | Dépend d’un échec de partage et de la tâche de partage. | Confirmer au pilote que l’échec est un cas à traiter dans le parcours minimal et que la relance est la reprise attendue. |
+| ID absent — Révoquer le partage d’une recette. | **À arbitrer avant le MVP** | La vision décrit un partage révocable, mais la carte ne qualifie pas cette propriété de contrainte non négociable pour le parcours de Sophie. | Dépend d’un partage existant. | Si la révocabilité est obligatoire, inclure cette tâche au MVP; sinon la reporter aux versions ultérieures. |
+| ID absent — Rechercher une recette selon une variante. | **À arbitrer : MVP ou version suivante** | Le résultat attendu inclut des variantes retrouvables, mais la carte ne dit pas si la recherche par ingrédients suffit à les retrouver. | Dépend de variantes distinguables et accessibles à la recherche. | Si la recherche dédiée est nécessaire pour satisfaire le résultat du MVP, la retenir au MVP; sinon la placer en version suivante. |
+| ID absent — Rechercher une recette selon la saison. | **Version suivante proposée** | Option de recherche supplémentaire, non nécessaire au chemin nominal par ingrédients. | Dépend de recettes accessibles et de critères de saison disponibles; ces dépendances ne sont pas détaillées. | Prioriser si les retours du pilote montrent que la recherche par ingrédients ne permet pas aux utilisateurs de retrouver les recettes voulues et qu’ils cherchent par saison. |
+| ID absent — Partager une recette dans un groupe privé. | **Versions ultérieures proposées** | Variante de partage qui n’est pas nécessaire si le partage au groupe d’amis suffit au résultat minimal. | Dépend de la tâche de partage et de la disponibilité du groupe privé. | Réexaminer si le pilote révèle que le partage au groupe d’amis ne répond pas au besoin d’accès souhaité. |
+| ID absent — Partager une recette au moyen d’un lien privé avec expiration. | **Versions ultérieures proposées** | Autre option de partage; aucun élément de la carte ne la rend nécessaire au chemin nominal. | Dépend du partage et d’un lien privé avec expiration. | Réexaminer si les retours montrent que le groupe d’amis ne permet pas le partage souhaité. |
+
+### MVP proposé : résultat et observation
+
+**Résultat observable visé :** Sophie a ajouté une recette, créé une variante saisonnière, retrouvé une recette correspondant aux ingrédients disponibles et partagé une recette avec son groupe; le groupe peut accéder à la recette partagée.
+
+**Hypothèse de MVP à tester — formulation proposée, non présente comme telle dans la source :** le parcours décrit permet à Sophie de conserver une création et sa variante, de retrouver une recette adaptée, puis de la partager avec son groupe.
+
+Pour évaluer cette hypothèse, observer si Sophie peut réaliser les tâches retenues, si elle retrouve effectivement une recette correspondante, si le groupe accède à la recette partagée, et où elle s’arrête ou demande de l’aide. Observer séparément les reprises après erreur de saisie, recherche sans résultat et échec de partage. Aucun seuil de réussite ni résultat de pilote n’est fourni dans la carte.
+
+### Version suivante : objectif utilisateur
+
+**Objectif proposé :** « Retrouver une recette que je cherche lorsque mes ingrédients ne suffisent pas à la retrouver. »
+
+La recherche par saison est la candidate la plus directe pour cet objectif. La recherche par variante ne peut être placée définitivement dans cette tranche avant d’avoir clarifié si elle est indispensable au résultat attendu du MVP. Sans retour pilote, la priorité n’est pas confirmée : la traiter d’abord si les utilisateurs rapportent qu’ils ne retrouvent pas leurs recettes avec les ingrédients disponibles et cherchent par saison.
+
+### Relecture du MVP et arbitrages
+
+Le parcours nominal va du souhait d’expérimenter à l’ajout manuel, la création d’une variante, la recherche par ingrédients et le partage. Il n’est **pas encore démontré de bout en bout** : la sélection de la recette à partager n’est pas décrite. Arbitrage proposé : confirmer que cette sélection est comprise dans « Partager une recette avec son groupe d’amis »; si ce n’est pas le cas, valider l’étape manquante avant de considérer le MVP complet. Aucune tâche nouvelle n’est ajoutée ici.
+
+Les reprises après erreur de saisie, absence de résultat et échec de partage sont envisagées au MVP car ces erreurs peuvent interrompre le chemin. Leur statut reste conditionnel : la carte les marque comme hypothèses à valider et ne fournit aucun résultat pilote pour confirmer leur priorité. La révocabilité du partage doit également être arbitrée avant de la reporter si elle constitue une contrainte obligatoire.
+
+**Éléments impossibles à classer avec les informations disponibles :**
+
+- Le caractère obligatoire ou non du partage contrôlé et révocable.
+- La recherche par variante, tant que le sens de « variantes retrouvables » n’est pas précisé.
+- La sélection de la recette à partager, qui n’est pas une tâche explicite de la carte.
+- La priorité des traitements d’erreur, faute de retours utilisateurs ou de résultats de pilote.
+- Les tâches des parcours 1, 2 et 4 dans ce découpage limité au parcours de Sophie.
+
+### Fonctionnalités écartées du MVP
+
+L’analyse ci-dessous couvre les tâches candidates du **parcours 3** listées dans le découpage. La carte ne fournit pas d’identifiants : les intitulés d’origine sont conservés comme références, sans créer d’ID. Aucun retour utilisateur ni résultat de pilote n’est disponible. « Reporter » signifie réexaminer plus tard; aucune tâche n’est déclarée « Exclure », car la source ne les désigne pas comme hors périmètre produit.
+
+| ID et fonctionnalité | Conséquence du retrait | Dépendance ou exigence concernée | Alternative minimale | Décision proposée | Justification | Condition de réexamen, si applicable |
+|---|---|---|---|---|---|---|
+| ID absent — Ajouter une recette manuellement. | Le parcours de Sophie n’a plus de création à faire évoluer, retrouver ou partager; l’hypothèse proposée n’est pas testable sur ce chemin. | Déclenche le parcours de création; aucun autre mode de création pour Sophie n’est établi. | Aucune alternative indiquée pour ce parcours. Les imports présents dans d’autres parcours ne sont pas présumés équivalents. | **Conserver** | Retirer cette tâche interrompt le parcours avant la création. | Revoir si le déclencheur et le mode de création sont redéfinis à partir de retours utilisateurs. |
+| ID absent — Créer une variante saisonnière. | Le parcours peut encore porter sur une recette, mais ne permet plus de tester l’hypothèse ni le résultat attendu concernant les variantes. | Dépend d’une recette créée; la relation entre original et variante est à clarifier. | Tester seulement la création et le partage d’une recette changerait l’hypothèse et réduirait le résultat attendu. | **Conserver** | La carte inclut les variantes dans le résultat; sans cette tâche, cette partie du résultat disparaît. | Revoir seulement si l’objectif du parcours est explicitement réduit sans variantes. |
+| ID absent — Rechercher une recette selon les ingrédients disponibles. | Sophie peut créer et partager, mais ne peut pas démontrer qu’elle retrouve une recette correspondant aux ingrédients disponibles. | Dépend d’une recette conservée et accessible à la recherche. | La recherche par saison ou par variante n’est pas démontrée comme substitut à la recherche par ingrédients. | **Conserver** | Son retrait empêche de tester la partie « retrouver une recette adaptée » de l’hypothèse. | Revoir si les retours conduisent à reformuler le besoin de recherche. |
+| ID absent — Partager une recette avec son groupe d’amis. | La recette n’est pas transmise au groupe; l’accès des amis, résultat attendu, ne peut pas être observé. | Dépend d’une recette à partager et d’un groupe accessible. La sélection après recherche reste à clarifier. La vision mentionne un partage contrôlé; son application à ce parcours reste à confirmer. | Le groupe privé et le lien avec expiration sont des modes différents, pas des substituts confirmés. | **Conserver** | Nécessaire pour tester la transmission, mais la dépendance de sélection empêche encore de démontrer le parcours complet. | Clarifier la sélection et si le partage au groupe répond à l’exigence de contrôle. |
+| ID absent — Corriger une recette ou une variante mal saisie. *(Hypothèse à valider.)* | Le chemin nominal avec une saisie exploitable reste testable; en cas d’erreur de saisie, le parcours peut s’arrêter sans reprise décrite. | Dépend d’une erreur de saisie; la carte marque cette reprise comme hypothèse, non comme exigence. | Aucune alternative de correction n’est documentée. Un scénario nominal sans erreur ne teste pas la reprise. | **Reporter** | Son retrait ne bloque pas le chemin nominal ni l’hypothèse de création/recherche/partage, mais réduit la récupération d’erreur. | Réexaminer si le pilote révèle des erreurs de saisie qui empêchent la poursuite du parcours. |
+| ID absent — Élargir les critères après une recherche sans résultat. *(Hypothèse à valider.)* | Si la recherche initiale ne donne aucun résultat, Sophie ne peut pas atteindre le résultat par ce chemin. Si elle en donne un, le scénario nominal reste testable. | Dépend d’une recherche sans résultat; aucun traitement alternatif validé n’est fourni. | Les recherches par saison ou variante ne garantissent pas un résultat et ne sont pas des reprises équivalentes établies. | **Reporter** | Le retrait ne bloque pas le scénario nominal avec un résultat, mais laisse le cas sans résultat sans reprise. | Réexaminer si les retours du pilote montrent que les recherches sans résultat interrompent fréquemment l’objectif. |
+| ID absent — Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* | Si le partage réussit, le parcours reste testable; si le partage échoue, l’accès du groupe n’est pas obtenu et aucune reprise n’est décrite. | Dépend d’un échec de partage; la relance est marquée comme hypothèse. | Aucune reprise alternative n’est indiquée. | **Reporter** | Le retrait ne bloque pas le partage nominal réussi, mais rend l’échec bloquant. | Réexaminer si le pilote révèle des échecs de partage qui empêchent l’accès attendu. |
+| ID absent — Révoquer le partage d’une recette. | Le parcours nominal de partage peut fonctionner, mais le contrôle après partage n’est pas assuré si la révocabilité est obligatoire. | La vision décrit un partage contrôlé et révocable; le caractère non négociable de ces propriétés pour ce parcours n’est pas établi. | Aucune alternative équivalente n’est indiquée; l’expiration d’un lien n’est pas la même chose que révoquer un partage existant. | **À clarifier** | Ne pas retirer avant de décider si la révocabilité est une exigence non négociable. | Arbitrer le caractère obligatoire du contrôle et de la révocabilité avant de figer le MVP. |
+| ID absent — Rechercher une recette selon une variante. | La recherche par ingrédients reste testable, mais on ne peut pas conclure qu’une variante est retrouvable si elle ne correspond pas à ces ingrédients. | Dépend de la distinction et de l’indexation des variantes, toutes deux à clarifier. | La recherche par ingrédients peut suffire pour certains résultats, sans garantir l’accès à une variante précise. | **À clarifier** | Le retrait est acceptable seulement si le résultat du MVP n’exige pas une recherche dédiée des variantes. | Réexaminer après avoir précisé ce que signifie « variantes retrouvables » et observé le parcours. |
+| ID absent — Rechercher une recette selon la saison. | Aucun blocage du parcours minimal si la recherche par ingrédients retrouve la recette; cette option de recherche n’est alors pas testée. | Aucun besoin de recherche par saison confirmé dans les retours disponibles. | La recherche par ingrédients est déjà retenue, mais ne répond pas nécessairement à une recherche motivée par la saison. | **Reporter** | Option alternative, sans preuve qu’elle soit indispensable au résultat minimal; aucune base ne justifie son exclusion définitive. | Réexaminer si les utilisateurs rapportent chercher par saison ou échouer avec les ingrédients disponibles. |
+| ID absent — Partager une recette dans un groupe privé. | Aucun blocage si le groupe d’amis permet le partage attendu; les besoins d’un groupe privé distinct restent non testés. | Dépend du besoin d’un groupe privé, non confirmé pour le parcours de Sophie. | Partager avec son groupe d’amis reste possible, mais ne garantit pas les mêmes règles d’accès. | **Reporter** | La carte décrit cette tâche comme une variante de partage, sans preuve qu’elle soit indispensable au résultat minimal. | Réexaminer si les retours montrent que le groupe d’amis ne répond pas au besoin d’accès. |
+| ID absent — Partager une recette au moyen d’un lien privé avec expiration. | Aucun blocage si le partage au groupe fonctionne; le besoin d’un lien expirant reste non testé. | Dépend d’un besoin d’accès par lien et d’expiration, non confirmé dans les retours. | Le partage au groupe est le chemin existant; il ne reproduit pas nécessairement l’accès par lien ni son expiration. | **Reporter** | Option de partage documentée, mais pas nécessaire au parcours nominal démontré. | Réexaminer si les utilisateurs demandent un partage individuel ou temporaire. |
+
+**Retrait cumulé des fonctionnalités proposées au report :** le chemin nominal conserve l’ajout manuel, la création de variante, la recherche par ingrédients et le partage avec le groupe. Il peut encore tester l’hypothèse proposée uniquement si les entrées sont exploitables, la recherche retourne une recette et le partage réussit. La sélection de la recette à partager reste un blocage non résolu. En cas d’erreur de saisie, d’absence de résultat ou d’échec de partage, le retrait cumulé des trois reprises reporte aussi toute récupération; le parcours s’interrompt à l’étape concernée. La révocabilité demeure à arbitrer séparément : si elle est non négociable, elle ne peut pas être retirée.
+
+**Arbitrages à valider :** confirmer la sélection après recherche; décider si une variante doit être recherchable indépendamment par variante; statuer sur la révocabilité comme exigence; accepter ou non un MVP limité au chemin nominal sans récupération pour les trois erreurs; ne réexaminer les options reportées qu’à partir de retours utilisateurs ou de résultats de pilote. Aucune fonctionnalité n’est proposée à l’exclusion du périmètre produit sur la seule base des éléments fournis.
+
+### Notes de cartographie transverses
+
+**Tâches non rattachées :** aucune. Toutes les tâches fournies sont associées à une activité; aucun identifiant de tâche n’était disponible.
+
+**Doublons possibles à examiner, sans fusionner les tâches :**
+
+- Importer une photo reçue par WhatsApp apparaît dans les parcours 1 et 2.
+- Corriger les éléments OCR apparaît dans les parcours 1 et 2.
+- Le partage dans un groupe privé et par lien privé avec expiration apparaît dans les parcours 1 et 3.
+- Les variantes saisonnières apparaissent dans les parcours 1 et 3.
+
+**Étapes manquantes à valider dans les autres parcours :**
+
+- **Parcours 1 :** après la capture et la validation, l’action qui conserve effectivement la recette manque. Le parcours s’interrompt avant la conservation, puis le partage. **Étape manquante à valider.**
+- **Parcours 2 :** après l’extraction et sa validation, l’action qui termine la conservation manque. Le parcours ne démontre donc pas comment la recette devient organisable, recherchable puis planifiable. **Étape manquante à valider.**
+- **Parcours 4 :** l’accès à une recette avant de commencer à la suivre n’est pas décrit. Le parcours s’interrompt avant la première étape si cette recette n’est pas déjà accessible. **Étape manquante à valider.**
+- Les échecs de capture, d’import, de recherche ou de partage ont des pistes marquées comme hypothèses, mais aucun parcours de récupération complet n’est établi dans la source.
+
+**Décisions déjà validées :** aucune n’est explicitement identifiée comme telle dans le fichier. « Documenté » indique un appui dans la vision ou la spécification, pas une validation par observation. Les tranches et le choix du MVP dans cette section restent des propositions.
+
