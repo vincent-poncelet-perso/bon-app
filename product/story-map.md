@@ -471,6 +471,29 @@ La carte source précise que ces activités ne constituent pas nécessairement u
 - Confirmer si le partage contrôlé et révocable est une contrainte non négociable pour ce parcours.
 - Décider si les erreurs de saisie, les recherches sans résultat et les échecs de partage doivent pouvoir être récupérés dans ce chemin minimal.
 
+## Dépendances du parcours MVP
+
+Le parcours minimum cohérent de Sophie est une proposition, pas un MVP validé. Le tableau distingue les prérequis explicitement établis dans les activités, tâches et résultats décrits des liens qui restent à confirmer. Ces dépendances entre tâches ne définissent pas un ordre de réalisation.
+
+### Dépendances établies
+
+| Tâche utilisateur | Prérequis | Ce qui est bloqué sans lui | Statut | Source |
+|---|---|---|---|---|
+| Créer une variante saisonnière. | Une recette doit être disponible. | La variante ne peut pas être créée à partir d’une recette absente. | Confirmé | « Créer et faire évoluer ses recettes » — la variante est créée à partir d’une recette; « Découpage des versions » — dépendance indiquée : une recette doit être disponible. |
+| Rechercher une recette selon les ingrédients disponibles. | Une recette doit avoir été créée et conservée, et être accessible à la recherche. | Aucune recette ne peut être retrouvée selon les ingrédients disponibles. | Confirmé | « Créer et faire évoluer ses recettes » — résultat attendu : créations et variantes conservées; « Retrouver une recette selon les ingrédients disponibles » — résultat attendu : retrouver une recette correspondante; « Découpage des versions » — dépendance indiquée : recette créée et conservée, accessible à la recherche. |
+| Partager une recette avec son groupe d’amis. | Une recette à partager et un groupe d’amis accessible doivent être disponibles. | Il n’y a pas de recette à transmettre, ou le groupe ne peut pas accéder au résultat attendu. | Confirmé | « Partager certaines recettes avec son groupe » — résultat attendu : les recettes choisies sont accessibles aux amis; « Découpage des versions » — dépendances indiquées : recette à partager et groupe accessible. |
+
+### Dépendances à confirmer
+
+| Tâche utilisateur | Prérequis suggéré | Ce qui serait bloqué sans lui | Statut | Source ou question à trancher |
+|---|---|---|---|---|
+| Créer une variante saisonnière. | La recette d’origine et la variante doivent pouvoir être distinguées. | La carte ne permet pas de confirmer comment identifier la variante comme liée à son original. | À confirmer | « Créer et faire évoluer ses recettes » — le saut à confirmer indique que les informations nécessaires pour distinguer l’original de ses variantes ne sont pas précisées. **Question :** quelles informations permettent à l’utilisateur de distinguer la variante de la recette d’origine, et la variante doit-elle être rattachée à celle-ci? |
+| Rechercher une recette selon les ingrédients disponibles. | Il faut savoir si la recherche doit aussi rendre retrouvables les variantes. | Si les variantes font partie du résultat attendu mais ne sont pas accessibles à cette recherche, leur récupération n’est pas démontrée. | À confirmer | « Parcours minimum cohérent » — le résultat attendu inclut des recettes et variantes retrouvables; « Retrouver une recette selon les ingrédients disponibles » — le saut à confirmer laisse ouverte la façon de retrouver une variante. **Question :** la recherche par ingrédients doit-elle aussi retrouver les variantes pour satisfaire ce résultat, ou la recherche par variante est-elle nécessaire? |
+| Partager une recette avec son groupe d’amis. | La sélection de la recette à partager après la recherche doit être comprise dans cette tâche ou clarifiée dans le parcours. | Le passage des résultats de recherche à la recette effectivement partagée n’est pas démontré. | À confirmer | « Parcours minimum cohérent » — la sélection après recherche n’est pas décrite et bloque la transition recherche → partage. **Question :** la sélection de la recette à partager est-elle comprise dans la tâche existante « Partager une recette avec son groupe d’amis »? |
+| Partager une recette avec son groupe d’amis. | Le partage contrôlé et révocable pourrait devoir être assuré dans ce parcours. | Si cette propriété est obligatoire, le parcours ne garantit pas le résultat attendu sans elle. | À confirmer | « Parcours minimum cohérent » — le partage est décrit comme contrôlé et révocable, mais son caractère non négociable pour cette tranche n’est pas établi. **Question :** le partage contrôlé et révocable est-il un prérequis obligatoire du MVP de Sophie? |
+
+**Prérequis établis pour le chemin nominal :** une recette disponible pour créer une variante; une recette créée, conservée et accessible à la recherche; une recette à partager et un groupe d’amis accessible. Le parcours minimum reste à valider et n’est pas démontré de bout en bout tant que la sélection après recherche n’est pas clarifiée.
+
 ## Découpage des versions
 
 Ce découpage est une **proposition**, limitée au parcours minimum cohérent de Sophie. Les parcours 1, 2 et 4 ont des objectifs distincts : leurs tâches ne sont pas classées dans les versions ci-dessous et ne sont pas déclarées hors périmètre produit. La source ne désigne explicitement aucun élément comme hors périmètre; les options placées en versions ultérieures sont reportées, pas exclues.
