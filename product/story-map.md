@@ -157,26 +157,20 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Importer une photo reçue sur WhatsApp. | Documenté — spécification v2.1, diapo 23 : « Paul importe une photo reçue sur WhatsApp. » |
-| Valider les informations extraites de la recette. | Documenté — spécification v2.1, diapo 26 : les éléments détectés sont présentés « pour validation ». |
+- Importer une photo reçue sur WhatsApp.
+- Valider les informations extraites de la recette.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Photographier une recette à conserver. | Documenté — spécification v2.1, diapo 21 : capture par photo. |
-| Ajouter une recette manuellement. | Documenté — spécification v2.1, diapo 24 : « Sophie ajoute ses recettes manuellement ». La variante n’est pas propre au profil de Paul. |
+- Photographier une recette à conserver.
+- Ajouter une recette manuellement.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Corriger les informations OCR incorrectes. | Documenté — spécification v2.1, diapo 71 : le tutoriel inclut « Corriger l’OCR ». |
-| Reprendre l’import si les informations restent inexploitables. | Hypothèse à valider — aucun parcours d’échec ou de nouvel essai n’est décrit. |
+- Corriger les informations OCR incorrectes.
+- Reprendre l’import si les informations restent inexploitables.
 
-**Saut à confirmer :** les documents n’indiquent pas l’action par laquelle Paul termine la conservation de la recette après l’extraction.
+**Saut à confirmer :** action par laquelle Paul termine la conservation de la recette après l’extraction.
 
 #### Organiser les recettes pour préparer les repas
 
@@ -184,24 +178,18 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Associer les tags « Rapide » et « Famille » à la recette. | Documenté — spécification v2.1, diapo 23 : « Il tague la recette “Rapide” et “Famille”. » |
+- Associer les tags « Rapide » et « Famille » à la recette.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Classer la recette par catégorie. | Documenté — spécification v2.1, diapo 30 : organisation par catégories. |
-| Classer la recette par saison. | Documenté — spécification v2.1, diapos 30 et 32 : organisation et recherche par saison. |
+- Classer la recette par catégorie.
+- Classer la recette par saison.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Corriger un tag ou un classement erroné. | Hypothèse à valider — la modification des tags ou classements incorrects n’est pas décrite dans le parcours de Paul. |
+- Corriger un tag ou un classement erroné.
 
-**Saut à confirmer :** le lien entre le classement de la recette et la décision de la sélectionner pour un repas n’est pas détaillé.
+**Saut à confirmer :** lien entre le classement de la recette et la décision de la sélectionner pour un repas.
 
 #### Retrouver une recette adaptée au besoin du moment
 
@@ -209,25 +197,19 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Rechercher une recette par son titre. | Documenté — vision, objectif « Aider les familles à retrouver leurs recettes conservées » : recherche simple « sur le titre ». |
-| Rechercher une recette par ingrédient. | Documenté — même passage de la vision : recherche simple « sur [...] les ingrédients ». |
+- Rechercher une recette par son titre.
+- Rechercher une recette par ingrédient.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Ouvrir une recette depuis la liste récente. | Documenté — vision, même objectif : « ouverture directe depuis une liste récente ». |
-| Rechercher une recette par temps de préparation. | Documenté — spécification v2.1, diapo 32 : recherche par temps. |
+- Ouvrir une recette depuis la liste récente.
+- Rechercher une recette par temps de préparation.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Modifier les critères après une recherche sans résultat. | Hypothèse à valider — les documents demandent de mesurer la réussite de recherche, mais ne décrivent pas la récupération sans résultat. |
+- Modifier les critères après une recherche sans résultat.
 
-**Saut à confirmer :** aucun passage ne précise si Paul choisit d’abord un tag ou un critère, ni comment il traite une recherche sans résultat.
+**Saut à confirmer :** préciser comment choisir un tag ou un critère, et comment traiter une recherche sans résultat.
 
 #### Planifier un repas à partir d’une recette
 
@@ -235,20 +217,18 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Ajuster les quantités avec sa conjointe. | Documenté — spécification v2.1, diapo 23 : « Avec sa conjointe, ils ajustent les quantités ». |
-| Planifier les repas avec sa conjointe. | Documenté — spécification v2.1, diapos 19 et 23 : Paul veut planifier ses repas ; le cas d’usage décrit la planification avec sa conjointe. |
+- Ajuster les quantités avec sa conjointe.
+- Planifier les repas avec sa conjointe.
 
 **Variantes**
 
-La spécification ne décrit pas de variante pour cette activité.
+Pas de variante pour cette activité.
 
 **Récupération**
 
-La spécification ne décrit pas d’action de récupération pour cette activité.
+Pas d’action de récupération pour cette activité.
 
-**Saut à confirmer :** les documents ne précisent pas si Paul planifie un seul repas ou plusieurs, ni comment il poursuit si les quantités ou les choix du foyer ne conviennent pas.
+**Saut à confirmer :** Préciser si la planification concerne un seul repas ou plusieurs, et comment poursuivre si les quantités ou les choix du foyer ne conviennent pas.
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
@@ -260,22 +240,18 @@ Profil associé : cuisinier amateur qui expérimente, crée des recettes et les 
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Ajouter une recette manuellement. | Documenté — spécification v2.1, diapo 24 : « Sophie ajoute ses recettes manuellement. » |
-| Créer une variante saisonnière. | Documenté — spécification v2.1, diapos 20 et 24 : Sophie crée des variantes selon les saisons. |
+- Ajouter une recette manuellement.
+- Créer une variante saisonnière.
 
 **Variantes**
 
-La spécification ne décrit pas d’autre mode de création propre au parcours de Sophie.
+Pas d’autre mode de création propre au parcours de Sophie.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Corriger une recette ou une variante mal saisie. | Hypothèse à valider — les documents décrivent l’ajout et la création de variantes, mais pas la récupération après une erreur de saisie. |
+- Corriger une recette ou une variante mal saisie.
 
-**Saut à confirmer :** le passage de la création d’une recette à la création d’une variante est illustré, mais les informations nécessaires pour distinguer l’original de ses variantes ne sont pas précisées.
+**Saut à confirmer :** Préciser les informations nécessaires pour distinguer l’original de ses variantes.
 
 #### Retrouver une recette selon les ingrédients disponibles
 
@@ -283,24 +259,18 @@ La spécification ne décrit pas d’autre mode de création propre au parcours 
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Rechercher une recette selon les ingrédients disponibles. | Documenté — spécification v2.1, diapo 24 : Sophie utilise la recherche avancée « selon les ingrédients disponibles ». |
+- Rechercher une recette selon les ingrédients disponibles.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Rechercher une recette selon la saison. | Documenté — spécification v2.1, diapo 32 : recherche par saison. |
-| Rechercher une recette selon une variante. | Documenté — spécification v2.1, diapo 32 : recherche par variante. |
+- Rechercher une recette selon la saison.
+- Rechercher une recette selon une variante.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Élargir les critères après une recherche sans résultat. | Hypothèse à valider — le parcours ne décrit pas de récupération après une recherche sans résultat. |
+- Élargir les critères après une recherche sans résultat.
 
-**Saut à confirmer :** la spécification ne précise pas si Sophie combine les ingrédients disponibles avec d’autres critères ou comment elle choisit entre plusieurs résultats.
+**Saut à confirmer :** préciser pas s'il faut combiner les ingrédients disponibles avec d’autres critères et comment choisir entre plusieurs résultats.
 
 #### Partager certaines recettes avec son groupe
 
@@ -308,25 +278,19 @@ La spécification ne décrit pas d’autre mode de création propre au parcours 
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Partager une recette avec son groupe d’amis. | Documenté — spécification v2.1, diapos 20 et 24 : Sophie partage ses recettes avec un groupe d’amis gourmets. |
+- Partager une recette avec son groupe d’amis.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Partager une recette dans un groupe privé. | Documenté — spécification v2.1, diapo 31 : partage dans des groupes privés, dont les amis. |
-| Partager une recette au moyen d’un lien privé avec expiration. | Documenté — spécification v2.1, diapo 31 : « Lien privé avec expiration ». |
+- Partager une recette dans un groupe privé.
+- Partager une recette au moyen d’un lien privé avec expiration.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Révoquer le partage d’une recette. | Documenté — vision, objectif de transmission : partage « révocable ». |
-| Relancer un partage qui n’a pas abouti. | Hypothèse à valider — aucun comportement de récupération après échec n’est décrit. |
+- Révoquer le partage d’une recette.
+- Relancer un partage qui n’a pas abouti.
 
-**Saut à confirmer :** la spécification ne précise pas comment Sophie choisit les recettes à partager, ni si ses amis peuvent commenter ou proposer des variantes.
+**Saut à confirmer :** préciser comment choisir les recettes à partager et s'il est possible de commenter ou de proposer des variantes.
 
 ### Parcours 4 — Garder le fil pendant la préparation
 
@@ -338,28 +302,23 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Consulter les ustensiles nécessaires avant de commencer. | Documenté — spécification v2.1, diapo 35 : mise en avant des ustensiles avant de commencer. |
-| Suivre une étape à la fois. | Documenté — spécification v2.1, diapo 35 : mode pas-à-pas avec affichage d’une seule étape. |
-| Utiliser une minuterie pendant la cuisson ou le repos. | Documenté — spécification v2.1, diapo 35 : minuteries intégrées pour la cuisson et le repos. |
+- Consulter les ustensiles nécessaires avant de commencer.
+- Suivre une étape à la fois.
+- Utiliser une minuterie pendant la cuisson ou le repos.
+- Désactiver la mise en veille du téléphone.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Demander vocalement l’étape suivante. | Documenté — spécification v2.1, diapo 35 : commande vocale « suivant ». |
-| Indiquer le nombre de portions souhaité. | Hypothèse à valider — la spécification v2.1, diapo 35, décrit un « ajustement automatique des quantités selon les portions », sans préciser l’action par laquelle l’utilisateur indique ce nombre. |
+- Demander vocalement l’étape suivante.
+- Indiquer le nombre de portions souhaité.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Revenir vocalement à l’étape précédente. | Documenté — spécification v2.1, diapo 35 : commande vocale « retour ». |
-| Relire la recette lorsque la progression est perdue. | Documenté — vision, objectif « Aider les personnes à garder le fil lorsqu’elles cuisinent » : les personnes perdent le fil et « doivent relire la recette pour reprendre ». |
-| Reprendre directement à l’étape en cours après une interruption. | Hypothèse à valider — la vision décrit le besoin de reprendre, mais aucun mode de reprise après interruption n’est spécifié. |
+- Revenir vocalement à l’étape précédente.
+- Relire la recette lorsque la progression est perdue.
+- Reprendre directement à l’étape en cours après une interruption.
 
-**Saut à confirmer :** la spécification détaille un accompagnement pas-à-pas, mais ne précise pas si la progression est mémorisée après une interruption ou si l’utilisateur peut reprendre sans relire.
+**Saut à confirmer :** préciser si la progression est mémorisée après une interruption et si l’utilisateur peut reprendre sans relire.
 
 ### Questions qui empêchent de compléter les parcours
 
