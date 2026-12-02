@@ -52,15 +52,15 @@ L’ordre de ce parcours est proposé : le cas d’usage de Sophie énumère ces
 
 ### Parcours 4 — Garder le fil pendant la préparation
 
-- **Profil :** personne qui suit une recette pendant qu’elle cuisine ; la vision ne décrit pas de persona distinct pour cet objectif.
+- **Profil :** personne qui suit une recette pendant qu’elle cuisine.
 - **Objectif :** se repérer dans la recette et éviter de perdre le fil de la préparation.
-- **Déclencheur :** la personne suit une recette pendant sa préparation ; le moment précis où elle commence à la consulter n’est pas indiqué.
+- **Déclencheur :** la personne suit une recette pendant sa préparation.
 - **Résultat final :** elle peut reprendre sa progression sans devoir relire la recette pour retrouver où elle en est.
 - **Synthèse :** Suivre les étapes en gardant le fil de la préparation.
 
-| Activité | Résultat pour l’utilisateur | Passage de la vision ou de la spécification qui l’appuie |
-|---|---|---|
-| Suivre les étapes en gardant le fil de la préparation | La personne sait où elle en est et évite de revenir en arrière pour retrouver sa progression. | Vision, « Bénéfices attendus » et objectif produit « Aider les personnes à garder le fil lorsqu’elles cuisinent ». |
+| Activité | Résultat pour l’utilisateur |
+|---|---|
+| Suivre les étapes en gardant le fil de la préparation | La personne sait où elle en est et évite de revenir en arrière pour retrouver sa progression. |
 
 La vision ne permet pas de décrire d’autres grandes activités pour ce parcours sans extrapoler.
 
