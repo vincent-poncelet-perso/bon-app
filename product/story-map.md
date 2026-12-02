@@ -87,12 +87,8 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Corriger les éléments OCR incorrects. | Documenté — spécification v2.1, diapo 71 : le tutoriel guide l’utilisateur pour « Corriger l’OCR ». |
-| Reprendre la capture si la recette reste illisible. | Hypothèse à valider — aucun parcours de récupération après une capture illisible n’est décrit. |
-
-**Saut à confirmer :** le passage de la validation des informations à leur conservation dans l’espace familial n’est pas détaillé.
+- Corriger les éléments OCR incorrects.
+- Reprendre la capture si la recette reste illisible.
 
 #### Documenter l’histoire et le savoir-faire associés à la recette
 
