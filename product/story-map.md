@@ -8,7 +8,7 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 
 - **Profil :** aîné ou membre de la famille qui souhaite transmettre ses recettes, son savoir-faire et les histoires qui les accompagnent (profil illustré par Marie, 72 ans).
 - **Objectif :** préserver une recette familiale et la transmettre avec son contexte aux générations suivantes.
-- **Déclencheur :** le souhait de transmettre est explicite.
+- **Déclencheur :** le souhait de transmettre.
 - **Résultat final :** une recette et son contexte sont partagés dans l’espace familial ; la famille peut ensuite la faire évoluer. Ce dernier prolongement est illustré dans le cas d’usage de Marie.
 - **Synthèse — ordre proposé :** Rassembler une recette familiale → Documenter son histoire et son savoir-faire → Transmettre la recette à ses proches → Faire évoluer la recette en famille.
 
@@ -23,16 +23,16 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 
 - **Profil :** parent qui reçoit des recettes et veut les organiser pour planifier des repas (profil illustré par Paul, 35 ans).
 - **Objectif :** retrouver et réutiliser des recettes adaptées aux repas familiaux.
-- **Déclencheur :** recevoir une recette, notamment par messagerie, ou vouloir organiser les recettes pour planifier les repas est mentionné ; le moment précis où le parcours commence n’est pas établi.
+- **Déclencheur :** recevoir une recette, notamment par messagerie, ou vouloir organiser les recettes pour planifier les repas.
 - **Résultat final :** une recette adaptée est retrouvée et utilisée pour planifier un repas avec son foyer.
 - **Synthèse — ordre proposé :** Rassembler ses recettes → Organiser les recettes pour les repas → Retrouver une recette adaptée → Planifier un repas avec cette recette.
 
-| Activité | Résultat pour l’utilisateur | Passage de la vision ou de la spécification qui l’appuie |
-|---|---|---|
-| Rassembler ses recettes dans un espace commun | Les recettes reçues ou conservées ne restent plus dispersées entre plusieurs supports. | Vision, « Problème auquel nous répondons » et bénéfice « Rassembler et retrouver ses recettes » ; spécification, diapositives 8 et 21. |
-| Organiser les recettes pour préparer les repas | Les recettes sont organisées de façon utile à la planification familiale. | Spécification, diapositive 19 (Paul veut organiser ses recettes pour planifier les repas) et diapositive 23 (il classe une recette et planifie avec sa conjointe). |
-| Retrouver une recette adaptée au besoin du moment | Le parent peut retrouver une recette conservée, par exemple un plat rapide et familial. | Vision, objectif « Aider les familles à retrouver leurs recettes conservées » ; spécification, diapositives 19 et 23. |
-| Planifier un repas à partir d’une recette | Le foyer peut intégrer la recette choisie à ses repas. | Spécification, diapositives 19 et 23 (planification des repas avec sa conjointe). |
+| Activité | Résultat pour l’utilisateur |
+|---|---|
+| Rassembler ses recettes dans un espace commun | Les recettes reçues ou conservées ne restent plus dispersées entre plusieurs supports. |
+| Organiser les recettes pour préparer les repas | Les recettes sont organisées de façon utile à la planification familiale. |
+| Retrouver une recette adaptée au besoin du moment | Le parent peut retrouver une recette conservée, par exemple un plat rapide et familial. |
+| Planifier un repas à partir d’une recette | Le foyer peut intégrer la recette choisie à ses repas. |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
