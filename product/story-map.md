@@ -2,13 +2,13 @@
 
 ## Grandes activités utilisateur
 
-Cette carte reprend uniquement la [vision produit](./vision.md) et le [document de spécification produit v2.1](./Document-de-spécifications-produit-v2.1.pptx). Les profils et cas d’usage décrits dans ces documents sont des intentions produit, pas des preuves de pratiques observées.
+Cette carte reprend la [vision produit](./vision.md) et le [document de spécification produit v2.1](./Document-de-spécifications-produit-v2.1.pptx). 
 
 ### Parcours 1 — Transmettre les recettes et le savoir-faire familial
 
 - **Profil :** aîné ou membre de la famille qui souhaite transmettre ses recettes, son savoir-faire et les histoires qui les accompagnent (profil illustré par Marie, 72 ans).
 - **Objectif :** préserver une recette familiale et la transmettre avec son contexte aux générations suivantes.
-- **Déclencheur :** le souhait de transmettre est explicite ; l’événement concret qui lance le parcours n’est pas précisé.
+- **Déclencheur :** le souhait de transmettre est explicite.
 - **Résultat final :** une recette et son contexte sont partagés dans l’espace familial ; la famille peut ensuite la faire évoluer. Ce dernier prolongement est illustré dans le cas d’usage de Marie.
 - **Synthèse — ordre proposé :** Rassembler une recette familiale → Documenter son histoire et son savoir-faire → Transmettre la recette à ses proches → Faire évoluer la recette en famille.
 
