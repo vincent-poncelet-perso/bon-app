@@ -12,12 +12,12 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 - **Résultat final :** une recette et son contexte sont partagés dans l’espace familial ; la famille peut ensuite la faire évoluer. Ce dernier prolongement est illustré dans le cas d’usage de Marie.
 - **Synthèse — ordre proposé :** Rassembler une recette familiale → Documenter son histoire et son savoir-faire → Transmettre la recette à ses proches → Faire évoluer la recette en famille.
 
-| Activité | Résultat pour l’utilisateur | Passage de la vision ou de la spécification qui l’appuie |
-|---|---|---|
-| Rassembler une recette familiale dans un espace durable | La recette jusque-là dispersée peut être conservée et retrouvée. | Vision, « Problème auquel nous répondons » et objectif « Aider les familles à retrouver leurs recettes conservées » ; spécification, diapositive 21, « Parcours utilisateur global ». |
-| Documenter l’histoire et le savoir-faire associés à la recette | Les souvenirs, anecdotes ou gestes transmis restent liés à la recette. | Vision, « Notre vision » et objectif « Aider les familles à transmettre les recettes et leur contexte » ; spécification, diapositives 18 et 22 (Marie raconte une anecdote). |
-| Transmettre la recette à ses proches | Les membres désignés de la famille peuvent accéder à la recette partagée. | Vision, « Bénéfices attendus » et objectif « Aider les familles à transmettre les recettes et leur contexte » ; spécification, diapositive 22 (partage dans l’espace familial). |
-| Faire évoluer la recette en famille | Une variante proposée par un proche peut enrichir l’héritage familial. | Vision, « Notre vision » (variantes inventées) ; spécification, diapositives 22 et 29 (variante proposée par les petits-enfants ; variantes par membre de la famille). |
+| Activité | Résultat pour l’utilisateur |
+|---|---|
+| Rassembler une recette familiale dans un espace durable | La recette jusque-là dispersée peut être conservée et retrouvée. |
+| Documenter l’histoire et le savoir-faire associés à la recette | Les souvenirs, anecdotes ou gestes transmis restent liés à la recette. |
+| Transmettre la recette à ses proches | Les membres désignés de la famille peuvent accéder à la recette partagée. |
+| Faire évoluer la recette en famille | Une variante proposée par un proche peut enrichir l’héritage familial. |
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
