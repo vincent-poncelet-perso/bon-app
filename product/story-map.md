@@ -96,24 +96,18 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Ajouter une anecdote sur sa mère. | Documenté — spécification v2.1, diapo 22 : « Elle ajoute une anecdote sur sa mère. » |
+- Ajouter une anecdote sur sa mère.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Ajouter une note personnelle. | Documenté — spécification v2.1, diapos 21, 29 et 33 : notes personnelles et anecdotes. |
-| Ajouter une photo à la recette. | Documenté — spécification v2.1, diapositives 21, 29 et 33 : ajout de photos et de médias. |
-| Ajouter une note vocale à la recette. | Documenté — spécification v2.1, diapositives 21 et 33 : notes vocales. |
-| Omettre l’anecdote. | Documenté — vision, objectif de transmission : le partage ne doit pas imposer l’ajout d’anecdotes ou de médias. |
+- Ajouter une note personnelle.
+- Ajouter une photo à la recette.
+- Ajouter une note vocale à la recette.
+- Omettre l’anecdote.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Retirer ou corriger une anecdote déjà associée à la recette. | Hypothèse à valider — les documents décrivent l’ajout, mais pas la correction ou le retrait d’une anecdote. |
+- Retirer ou corriger une anecdote déjà associée à la recette.
 
 #### Transmettre la recette à ses proches
 
@@ -121,23 +115,17 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Partager la recette dans l’espace familial. | Documenté — spécification v2.1, diapo 22 : « Elle partage la recette dans son espace familial. » |
+- Partager la recette dans l’espace familial.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Partager la recette dans un groupe privé. | Documenté — spécification v2.1, diapo 31 : groupes privés, dont la famille et les amis. |
-| Partager la recette au moyen d’un lien privé avec expiration. | Documenté — spécification v2.1, diapo 31 : « Lien privé avec expiration ». |
+- Partager la recette dans un groupe privé.
+- Partager la recette au moyen d’un lien privé avec expiration.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Révoquer un partage devenu indésirable. | Documenté — vision, objectif de transmission : le partage doit être « contrôlé et révocable ». |
-| Relancer un partage qui n’a pas abouti. | Hypothèse à valider — les documents ne décrivent pas la récupération après un échec de partage. |
+- Révoquer un partage devenu indésirable.
+- Relancer un partage qui n’a pas abouti.
 
 #### Faire évoluer la recette en famille
 
@@ -145,23 +133,17 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Proposer une variante sans gluten. | Documenté — spécification v2.1, diapo 22 : « Ses petits-enfants proposent une variante sans gluten. » |
+- Proposer une variante sans gluten.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Créer une variante saisonnière. | Documenté — spécification v2.1, diapos 24 et 29 : variantes saisonnières et variantes par membre de la famille. |
+- Créer une variante saisonnière.
 
 **Récupération**
 
-| Tâche | Appui |
-|---|---|
-| Consulter l’historique des modifications. | Hypothèse à valider — la spécification mentionne un « historique des modifications » (diapo 30), sans préciser son usage pour récupérer d’une erreur ou d’un désaccord. |
+- Consulter l’historique des modifications.
 
-**Saut à confirmer :** les documents ne précisent pas comment un proche accède à la recette d’origine avant de proposer une variante, ni qui peut modifier cette variante ensuite.
+**Saut à confirmer :** Préciser comment un proche accède à la recette d’origine avant de proposer une variante, et qui peut modifier cette variante ensuite.
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
