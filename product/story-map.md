@@ -62,7 +62,6 @@ L’ordre de ce parcours est proposé : le cas d’usage de Sophie énumère ces
 |---|---|
 | Suivre les étapes en gardant le fil de la préparation | La personne sait où elle en est et évite de revenir en arrière pour retrouver sa progression. |
 
-La vision ne permet pas de décrire d’autres grandes activités pour ce parcours sans extrapoler.
 
 ## Décomposition des activités en tâches
 
@@ -78,17 +77,13 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Scénario principal**
 
-| Tâche | Appui |
-|---|---|
-| Photographier une vieille recette manuscrite. | Documenté — spécification v2.1, diapo 22 : « Marie photographie une vieille recette manuscrite. » |
-| Valider les ingrédients et les étapes détectés. | Documenté — spécification v2.1, diapo 26 : les éléments détectés sont « surlignés [...] pour validation ». |
-| Conserver la recette dans l’espace familial. | Hypothèse à valider — le cas de Marie indique qu’elle partage ensuite la recette dans cet espace (diapo 22), sans préciser l’action qui l’y conserve avant le partage. |
+- Photographier une vieille recette manuscrite.
+- Valider les ingrédients et les étapes détectés.
+- Conserver la recette dans l’espace familial.
 
 **Variantes**
 
-| Tâche | Appui |
-|---|---|
-| Importer une photo reçue par WhatsApp. | Documenté — spécification v2.1, diapos 21 et 27 : « Capture d’une recette (photo, import WhatsApp) » et import WhatsApp/SMS. Cette variante n’est pas propre au profil de Marie. |
+- Importer une photo reçue par WhatsApp.
 
 **Récupération**
 
