@@ -38,15 +38,15 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 
 - **Profil :** cuisinier amateur qui expérimente, crée des recettes et les partage (profil illustré par Sophie, 28 ans).
 - **Objectif :** retrouver et partager ses créations et leurs variantes.
-- **Déclencheur :** l’envie d’expérimenter ou de créer des variantes saisonnières est décrite ; le déclencheur concret du parcours n’est pas précisé.
+- **Déclencheur :** l’envie d’expérimenter ou de créer des variantes saisonnières.
 - **Résultat final :** les recettes et variantes sont conservées, retrouvables et certaines sont partagées avec son groupe d’amis.
 - **Synthèse — ordre proposé :** Créer une recette → Faire évoluer ses variantes → Retrouver une recette selon les ingrédients disponibles → Partager certaines recettes avec son groupe.
 
-| Activité | Résultat pour l’utilisateur | Passage de la vision ou de la spécification qui l’appuie |
-|---|---|---|
-| Créer et faire évoluer ses recettes | Les créations et adaptations saisonnières de la personne sont conservées. | Vision, « Pour qui » et bénéfice « Retrouver ses adaptations » ; spécification, diapositives 20 et 24 (Sophie crée des variantes saisonnières). |
-| Retrouver une recette selon les ingrédients disponibles | La personne peut choisir parmi ses recettes en fonction de ce qu’elle a sous la main. | Spécification, diapositive 24 (recherche selon les ingrédients disponibles) et diapositive 32. |
-| Partager certaines recettes avec son groupe | Les recettes choisies sont transmises à ses amis gourmets. | Vision, « Pour qui » ; spécification, diapositives 20 et 24. |
+| Activité | Résultat pour l’utilisateur |
+|---|---|
+| Créer et faire évoluer ses recettes | Les créations et adaptations saisonnières de la personne sont conservées. |
+| Retrouver une recette selon les ingrédients disponibles | La personne peut choisir parmi ses recettes en fonction de ce qu’elle a sous la main. |
+| Partager certaines recettes avec son groupe | Les recettes choisies sont transmises à ses amis gourmets. |
 
 L’ordre de ce parcours est proposé : le cas d’usage de Sophie énumère ces activités, mais ne précise pas qu’elles constituent une séquence nécessaire.
 
