@@ -90,6 +90,8 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 - Corriger les éléments OCR incorrects.
 - Reprendre la capture si la recette reste illisible.
 
+**Saut à confirmer :** le passage de la validation des informations à leur conservation dans l’espace familial.
+
 #### Documenter l’histoire et le savoir-faire associés à la recette
 
 **Résultat attendu :** les souvenirs ou savoir-faire voulus par la personne restent associés à la recette.
