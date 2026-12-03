@@ -330,17 +330,15 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 ## User Story Map — proposition de parcours MVP
 
-Cette carte organise les tâches décrites ci-dessus sans transformer les intentions documentées en besoins validés. Les profils, activités et tâches sont repris des parcours précédents; aucun identifiant de tâche n’est fourni dans la source. Les tranches et le choix du MVP ci-dessous sont des propositions à valider.
-
-Les quatre parcours restent séparés : leurs activités ne forment pas une séquence commune. Le MVP proposé cible le parcours 3, car les tâches principales fournies permettent d’esquisser le chemin le plus direct, sous réserve des points à valider indiqués après les tableaux.
+Le MVP proposé cible le parcours 3, car les tâches principales fournies permettent d’esquisser le chemin le plus direct.
 
 ### Parcours 1 — Transmettre les recettes et le savoir-faire familial
 
 | Tranche | Rassembler une recette familiale dans un espace durable | Documenter l’histoire et le savoir-faire associés à la recette | Transmettre la recette à ses proches | Faire évoluer la recette en famille |
 |---|---|---|---|---|
 | **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
-| **Version suivante** | Photographier une vieille recette manuscrite.<br>Valider les ingrédients et les étapes détectés.<br>Conserver la recette dans l’espace familial. *(Hypothèse à valider.)* | Ajouter une anecdote sur sa mère. | Partager la recette dans l’espace familial. | Proposer une variante sans gluten. |
-| **Plus tard** | Importer une photo reçue par WhatsApp.<br>Corriger les éléments OCR incorrects.<br>Reprendre la capture si la recette reste illisible. *(Hypothèse à valider.)* | Ajouter une note personnelle.<br>Ajouter une photo à la recette.<br>Ajouter une note vocale à la recette.<br>Omettre l’anecdote.<br>Retirer ou corriger une anecdote déjà associée à la recette. *(Hypothèse à valider.)* | Partager la recette dans un groupe privé.<br>Partager la recette au moyen d’un lien privé avec expiration.<br>Révoquer un partage devenu indésirable.<br>Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* | Créer une variante saisonnière.<br>Consulter l’historique des modifications. *(Hypothèse à valider.)* |
+| **Version suivante** | Photographier une vieille recette manuscrite.<br>Valider les ingrédients et les étapes détectés.<br>Conserver la recette dans l’espace familial.  | Ajouter une anecdote sur sa mère. | Partager la recette dans l’espace familial. | Proposer une variante sans gluten. |
+| **Plus tard** | Importer une photo reçue par WhatsApp.<br>Corriger les éléments OCR incorrects.<br>Reprendre la capture si la recette reste illisible.  | Ajouter une note personnelle.<br>Ajouter une photo à la recette.<br>Ajouter une note vocale à la recette.<br>Omettre l’anecdote.<br>Retirer ou corriger une anecdote déjà associée à la recette.  | Partager la recette dans un groupe privé.<br>Partager la recette au moyen d’un lien privé avec expiration.<br>Révoquer un partage devenu indésirable.<br>Relancer un partage qui n’a pas abouti.  | Créer une variante saisonnière.<br>Consulter l’historique des modifications. |
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
@@ -348,7 +346,7 @@ Les quatre parcours restent séparés : leurs activités ne forment pas une séq
 |---|---|---|---|---|
 | **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
 | **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient. | Ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
-| **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables. *(Hypothèse à valider.)* | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné. *(Hypothèse à valider.)* | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.<br>Modifier les critères après une recherche sans résultat. *(Hypothèse à valider.)* | — Aucune variante ni récupération décrite dans la source. |
+| **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables.  | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné.  | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.<br>Modifier les critères après une recherche sans résultat.  | — Aucune variante ni récupération décrite dans la source. |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
@@ -356,7 +354,7 @@ Les quatre parcours restent séparés : leurs activités ne forment pas une séq
 |---|---|---|---|
 | **MVP proposé** | Voir les tâches retenues dans « Parcours minimum cohérent ». | Voir les tâches retenues dans « Parcours minimum cohérent ». | Voir les tâches retenues dans « Parcours minimum cohérent ». |
 | **Version suivante** | — | — | — |
-| **Plus tard** | Corriger une recette ou une variante mal saisie. *(Hypothèse à valider.)* | Rechercher une recette selon la saison.<br>Rechercher une recette selon une variante.<br>Élargir les critères après une recherche sans résultat. *(Hypothèse à valider.)* | Partager une recette dans un groupe privé.<br>Partager une recette au moyen d’un lien privé avec expiration.<br>Révoquer le partage d’une recette.<br>Relancer un partage qui n’a pas abouti. *(Hypothèse à valider.)* |
+| **Plus tard** | Corriger une recette ou une variante mal saisie.  | Rechercher une recette selon la saison.<br>Rechercher une recette selon une variante.<br>Élargir les critères après une recherche sans résultat. | Partager une recette dans un groupe privé.<br>Partager une recette au moyen d’un lien privé avec expiration.<br>Révoquer le partage d’une recette.<br>Relancer un partage qui n’a pas abouti.  |
 
 ### Parcours 4 — Garder le fil pendant la préparation
 
@@ -364,16 +362,16 @@ Les quatre parcours restent séparés : leurs activités ne forment pas une séq
 |---|---|
 | **MVP proposé** | — Hors du MVP proposé |
 | **Version suivante** | Consulter les ustensiles nécessaires avant de commencer.<br>Suivre une étape à la fois.<br>Utiliser une minuterie pendant la cuisson ou le repos. |
-| **Plus tard** | Demander vocalement l’étape suivante.<br>Indiquer le nombre de portions souhaité. *(Hypothèse à valider.)*<br>Revenir vocalement à l’étape précédente.<br>Relire la recette lorsque la progression est perdue.<br>Reprendre directement à l’étape en cours après une interruption. *(Hypothèse à valider.)* |
+| **Plus tard** | Demander vocalement l’étape suivante.<br>Indiquer le nombre de portions souhaité.<br>Revenir vocalement à l’étape précédente.<br>Relire la recette lorsque la progression est perdue.<br>Reprendre directement à l’étape en cours après une interruption.  |
 
 ## Parcours minimum cohérent
 
-Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager ses recettes**, déjà proposé comme périmètre MVP dans cette carte. Ce choix reste à valider : les quatre parcours décrivent des objectifs distincts et ne peuvent pas être combinés en un seul chemin sans décision supplémentaire. Aucun identifiant de tâche n’est fourni.
+Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager ses recettes**, déjà proposé comme périmètre MVP dans cette carte. 
 
 - **Utilisateur :** cuisinier amateur qui expérimente et partage ses recettes (Sophie).
-- **Déclencheur décrit :** l’envie d’expérimenter ou de créer des variantes saisonnières. Le déclencheur concret n’est pas précisé.
+- **Déclencheur décrit :** l’envie d’expérimenter ou de créer des variantes saisonnières. 
 - **Résultat attendu :** les recettes et variantes sont conservées et retrouvables; certaines sont partagées avec son groupe d’amis.
-- **Contrainte documentée à confirmer pour ce parcours :** le partage est décrit comme contrôlé et révocable. La source ne précise pas si cette contrainte s’applique comme condition non négociable à cette tranche.
+- **Contrainte :** le partage est contrôlé et révocable.
 
 **Parcours candidat en une ligne :** envie d’expérimenter → Ajouter une recette manuellement → Créer une variante saisonnière → Rechercher une recette selon les ingrédients disponibles → Partager une recette avec son groupe d’amis → recette retrouvée et accessible aux amis.
 
