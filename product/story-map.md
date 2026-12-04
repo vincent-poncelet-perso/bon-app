@@ -21,18 +21,18 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
-- **Profil :** parent qui reçoit des recettes et veut les organiser pour planifier des repas (profil illustré par Paul, 35 ans).
-- **Objectif :** retrouver et réutiliser des recettes adaptées aux repas familiaux.
-- **Déclencheur :** recevoir une recette, notamment par messagerie, ou vouloir organiser les recettes pour planifier les repas.
-- **Résultat final :** une recette adaptée est retrouvée et utilisée pour planifier un repas avec son foyer.
-- **Synthèse — ordre proposé :** Rassembler ses recettes → Organiser les recettes pour les repas → Retrouver une recette adaptée → Planifier un repas avec cette recette.
+- **Profil :** parent qui reçoit des recettes et veut les organiser et les réutiliser pour les repas familiaux (profil illustré par Paul, 35 ans); la planification peut prolonger cet usage.
+- **Objectif :** retrouver et réutiliser des recettes adaptées aux repas familiaux; la planification est un prolongement, pas l’objectif central.
+- **Déclencheur :** recevoir une recette, notamment par messagerie, ou chercher une recette à réutiliser pour un repas familial.
+- **Résultat final :** une recette adaptée est retrouvée et réutilisée; le foyer peut ensuite l’intégrer à la planification d’un repas.
+- **Synthèse — ordre proposé :** Rassembler ses recettes → Organiser les recettes pour les repas → Retrouver et réutiliser une recette adaptée → éventuellement planifier un repas avec cette recette.
 
 | Activité | Résultat pour l’utilisateur |
 |---|---|
 | Rassembler ses recettes dans un espace commun | Les recettes reçues ou conservées ne restent plus dispersées entre plusieurs supports. |
-| Organiser les recettes pour préparer les repas | Les recettes sont organisées de façon utile à la planification familiale. |
+| Organiser les recettes pour préparer les repas | Les recettes sont faciles à retrouver et à réutiliser pour les repas familiaux; la planification est un usage possible en prolongement. |
 | Retrouver une recette adaptée au besoin du moment | Le parent peut retrouver une recette conservée, par exemple un plat rapide et familial. |
-| Planifier un repas à partir d’une recette | Le foyer peut intégrer la recette choisie à ses repas. |
+| Planifier un repas à partir d’une recette | Prolongement facultatif : le foyer peut intégrer à sa planification une recette déjà retrouvée et réutilisée. |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
@@ -151,7 +151,7 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
-Profil associé : parent qui reçoit des recettes et les organise pour planifier les repas (Paul).
+Profil associé : parent qui reçoit et organise des recettes pour les réutiliser dans les repas familiaux (Paul); la planification peut prolonger cet usage.
 
 #### Rassembler ses recettes dans un espace commun
 
@@ -217,7 +217,7 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 #### Planifier un repas à partir d’une recette
 
-**Résultat attendu :** le foyer planifie des repas à partir des recettes retenues.
+**Résultat attendu :** en prolongement de la recherche et de la réutilisation d’une recette, le foyer peut planifier un repas à partir des recettes retenues.
 
 **Scénario principal**
 
@@ -232,7 +232,7 @@ Pas de variante pour cette activité.
 
 Pas d’action de récupération pour cette activité.
 
-**Saut à confirmer :** Préciser si la planification concerne un seul repas ou plusieurs, et comment poursuivre si les quantités ou les choix du foyer ne conviennent pas.
+**Saut à confirmer, si cette extension est retenue :** préciser si la planification concerne un seul repas ou plusieurs, et comment poursuivre si les quantités ou les choix du foyer ne conviennent pas.
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
@@ -328,8 +328,7 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 ### Questions qui empêchent de compléter les parcours
 
-1. Pour le parent, la planification des repas est-elle un objectif utilisateur central, ou seulement un prolongement de la recherche et de la réutilisation d’une recette ?
-2. Pour la personne qui cuisine, la progression doit-elle être reprise après une interruption, ou le besoin se limite-t-il au suivi des étapes et au retour à l’étape précédente ?
+1. Pour la personne qui cuisine, la progression doit-elle être reprise après une interruption, ou le besoin se limite-t-il au suivi des étapes et au retour à l’étape précédente ?
 
 ## User Story Map — proposition de parcours MVP
 
@@ -348,7 +347,7 @@ Le MVP proposé cible le parcours 3, car les tâches principales fournies permet
 | Tranche | Rassembler ses recettes dans un espace commun | Organiser les recettes pour préparer les repas | Retrouver une recette adaptée au besoin du moment | Planifier un repas à partir d’une recette |
 |---|---|---|---|---|
 | **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
-| **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette.<br>Enregistrer la recette dans l’espace commun et confirmer son ajout. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient.<br>Afficher un message sans résultat, modifier ou effacer les filtres, puis relancer la recherche. | Ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
+| **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette.<br>Enregistrer la recette dans l’espace commun et confirmer son ajout. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient.<br>Afficher un message sans résultat, modifier ou effacer les filtres, puis relancer la recherche. | Prolongement facultatif, après la recherche et la réutilisation : ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
 | **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables.<br>Compléter manuellement les champs essentiels de la recette importée si l’OCR échoue.<br>Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.  | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné.  | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.  | — Aucune variante ni récupération décrite dans la source. |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
@@ -649,9 +648,9 @@ L’analyse ci-dessous couvre les tâches candidates du **parcours 3** listées 
 **Étapes manquantes à valider dans les autres parcours :**
 
 - **Parcours 1 :** après la capture et la validation, l’action qui conserve effectivement la recette manque. Le parcours s’interrompt avant la conservation, puis le partage. **Étape manquante à valider.**
-- **Parcours 2 :** après l’extraction et sa validation, l’action qui termine la conservation manque. Le parcours ne démontre donc pas comment la recette devient organisable, recherchable puis planifiable. **Étape manquante à valider.**
+- **Parcours 2 :** après l’extraction et sa validation, l’action qui termine la conservation manque. Le parcours ne démontre donc pas comment la recette devient organisable puis recherchable. La planification est un prolongement facultatif, pas un prérequis du résultat principal. **Étape manquante à valider.**
 - **Parcours 4 :** l’accès à une recette avant de commencer à la suivre n’est pas décrit. Le parcours s’interrompt avant la première étape si cette recette n’est pas déjà accessible. **Étape manquante à valider.**
 - Les échecs de capture, d’import, de recherche ou de partage ont des pistes marquées comme hypothèses, mais aucun parcours de récupération complet n’est établi dans la source.
 
-**Décisions déjà validées :** aucune n’est explicitement identifiée comme telle dans le fichier. « Documenté » indique un appui dans la vision ou la spécification, pas une validation par observation. Les tranches et le choix du MVP dans cette section restent des propositions.
+**Décision de cadrage retenue :** pour le parcours 2, retrouver et réutiliser une recette adaptée constitue l’objectif central; planifier un repas à partir de cette recette est un prolongement facultatif. Cela ne valide pas les comportements détaillés de planification ni le choix du MVP. « Documenté » indique un appui dans la vision ou la spécification, pas une validation par observation. Les tranches et le choix du MVP dans cette section restent des propositions.
 
