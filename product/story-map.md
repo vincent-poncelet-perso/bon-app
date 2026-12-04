@@ -79,7 +79,7 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 - Photographier une vieille recette manuscrite.
 - Valider les ingrédients et les étapes détectés.
-- Conserver la recette dans l’espace familial.
+- Enregistrer la recette dans l’espace familial et confirmer son ajout.
 
 **Variantes**
 
@@ -89,8 +89,8 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 - Corriger les éléments OCR incorrects.
 - Reprendre la capture si la recette reste illisible.
-
-**Saut à confirmer :** le passage de la validation des informations à leur conservation dans l’espace familial.
+- Saisir manuellement les informations essentielles de la recette photographiée si l’OCR échoue.
+- Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.
 
 #### Documenter l’histoire et le savoir-faire associés à la recette
 
@@ -159,6 +159,7 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 - Importer une photo reçue sur WhatsApp.
 - Valider les informations extraites de la recette.
+- Enregistrer la recette dans l’espace commun et confirmer son ajout.
 
 **Variantes**
 
@@ -169,8 +170,8 @@ Profil associé : parent qui reçoit des recettes et les organise pour planifier
 
 - Corriger les informations OCR incorrectes.
 - Reprendre l’import si les informations restent inexploitables.
-
-**Saut à confirmer :** action par laquelle Paul termine la conservation de la recette après l’extraction.
+- Compléter manuellement les champs essentiels de la recette importée si l’OCR échoue.
+- Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.
 
 #### Organiser les recettes pour préparer les repas
 
@@ -322,11 +323,10 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 ### Questions qui empêchent de compléter les parcours
 
-1. Après la capture et la validation d’une recette, quelle action termine sa conservation dans l’espace ? Que peut faire la personne si la photo ou l’OCR reste inexploitable ?
-2. Lorsqu’une recherche ne renvoie aucun résultat, quelles options l’utilisateur peut-il suivre pour retrouver sa recette ?
-3. Après le partage, qui peut modifier la recette d’origine ou proposer une variante, et comment l’auteur distingue-t-il une variante d’une modification de l’original ?
-4. Pour le parent, la planification des repas est-elle un objectif utilisateur central, ou seulement un prolongement de la recherche et de la réutilisation d’une recette ?
-5. Pour la personne qui cuisine, la progression doit-elle être reprise après une interruption, ou le besoin se limite-t-il au suivi des étapes et au retour à l’étape précédente ?
+1. Lorsqu’une recherche ne renvoie aucun résultat, quelles options l’utilisateur peut-il suivre pour retrouver sa recette ?
+2. Après le partage, qui peut modifier la recette d’origine ou proposer une variante, et comment l’auteur distingue-t-il une variante d’une modification de l’original ?
+3. Pour le parent, la planification des repas est-elle un objectif utilisateur central, ou seulement un prolongement de la recherche et de la réutilisation d’une recette ?
+4. Pour la personne qui cuisine, la progression doit-elle être reprise après une interruption, ou le besoin se limite-t-il au suivi des étapes et au retour à l’étape précédente ?
 
 ## User Story Map — proposition de parcours MVP
 
@@ -337,16 +337,16 @@ Le MVP proposé cible le parcours 3, car les tâches principales fournies permet
 | Tranche | Rassembler une recette familiale dans un espace durable | Documenter l’histoire et le savoir-faire associés à la recette | Transmettre la recette à ses proches | Faire évoluer la recette en famille |
 |---|---|---|---|---|
 | **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
-| **Version suivante** | Photographier une vieille recette manuscrite.<br>Valider les ingrédients et les étapes détectés.<br>Conserver la recette dans l’espace familial.  | Ajouter une anecdote sur sa mère. | Partager la recette dans l’espace familial. | Proposer une variante sans gluten. |
-| **Plus tard** | Importer une photo reçue par WhatsApp.<br>Corriger les éléments OCR incorrects.<br>Reprendre la capture si la recette reste illisible.  | Ajouter une note personnelle.<br>Ajouter une photo à la recette.<br>Ajouter une note vocale à la recette.<br>Omettre l’anecdote.<br>Retirer ou corriger une anecdote déjà associée à la recette.  | Partager la recette dans un groupe privé.<br>Partager la recette au moyen d’un lien privé avec expiration.<br>Révoquer un partage devenu indésirable.<br>Relancer un partage qui n’a pas abouti.  | Créer une variante saisonnière.<br>Consulter l’historique des modifications. |
+| **Version suivante** | Photographier une vieille recette manuscrite.<br>Valider les ingrédients et les étapes détectés.<br>Enregistrer la recette dans l’espace familial et confirmer son ajout.  | Ajouter une anecdote sur sa mère. | Partager la recette dans l’espace familial. | Proposer une variante sans gluten. |
+| **Plus tard** | Importer une photo reçue par WhatsApp.<br>Corriger les éléments OCR incorrects.<br>Reprendre la capture si la recette reste illisible.<br>Saisir manuellement les informations essentielles de la recette photographiée si l’OCR échoue.<br>Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.  | Ajouter une note personnelle.<br>Ajouter une photo à la recette.<br>Ajouter une note vocale à la recette.<br>Omettre l’anecdote.<br>Retirer ou corriger une anecdote déjà associée à la recette.  | Partager la recette dans un groupe privé.<br>Partager la recette au moyen d’un lien privé avec expiration.<br>Révoquer un partage devenu indésirable.<br>Relancer un partage qui n’a pas abouti.  | Créer une variante saisonnière.<br>Consulter l’historique des modifications. |
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
 | Tranche | Rassembler ses recettes dans un espace commun | Organiser les recettes pour préparer les repas | Retrouver une recette adaptée au besoin du moment | Planifier un repas à partir d’une recette |
 |---|---|---|---|---|
 | **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
-| **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient. | Ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
-| **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables.  | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné.  | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.<br>Modifier les critères après une recherche sans résultat.  | — Aucune variante ni récupération décrite dans la source. |
+| **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette.<br>Enregistrer la recette dans l’espace commun et confirmer son ajout. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient. | Ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
+| **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables.<br>Compléter manuellement les champs essentiels de la recette importée si l’OCR échoue.<br>Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.  | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné.  | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.<br>Modifier les critères après une recherche sans résultat.  | — Aucune variante ni récupération décrite dans la source. |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
