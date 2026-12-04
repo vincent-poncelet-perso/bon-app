@@ -53,14 +53,14 @@ L’ordre de ce parcours est proposé : le cas d’usage de Sophie énumère ces
 ### Parcours 4 — Garder le fil pendant la préparation
 
 - **Profil :** personne qui suit une recette pendant qu’elle cuisine.
-- **Objectif :** se repérer dans la recette et éviter de perdre le fil de la préparation.
+- **Objectif :** suivre les étapes d’une recette et pouvoir revenir à l’étape précédente.
 - **Déclencheur :** la personne suit une recette pendant sa préparation.
-- **Résultat final :** elle peut reprendre sa progression sans devoir relire la recette pour retrouver où elle en est.
+- **Résultat final :** elle suit les étapes et peut revenir à la précédente sans que le téléphone se verrouille pendant le suivi.
 - **Synthèse :** Suivre les étapes en gardant le fil de la préparation.
 
 | Activité | Résultat pour l’utilisateur |
 |---|---|
-| Suivre les étapes en gardant le fil de la préparation | La personne sait où elle en est et évite de revenir en arrière pour retrouver sa progression. |
+| Suivre les étapes en gardant le fil de la préparation | La personne suit les étapes, peut revenir à l’étape précédente et garde son téléphone déverrouillé pendant le suivi. |
 
 
 ## Décomposition des activités en tâches
@@ -304,14 +304,15 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 #### Suivre les étapes en gardant le fil de la préparation
 
-**Résultat attendu :** la personne sait où elle en est et évite de relire toute la recette pour retrouver sa progression.
+**Résultat attendu :** la personne suit les étapes de la recette et peut revenir à l’étape précédente.
+
+**Comportement attendu :** le téléphone ne se verrouille pas pendant le suivi de la recette.
 
 **Scénario principal**
 
 - Consulter les ustensiles nécessaires avant de commencer.
 - Suivre une étape à la fois.
 - Utiliser une minuterie pendant la cuisson ou le repos.
-- Désactiver la mise en veille du téléphone.
 
 **Variantes**
 
@@ -320,15 +321,7 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 **Récupération**
 
-- Revenir vocalement à l’étape précédente.
-- Relire la recette lorsque la progression est perdue.
-- Reprendre directement à l’étape en cours après une interruption.
-
-**Saut à confirmer :** préciser si la progression est mémorisée après une interruption et si l’utilisateur peut reprendre sans relire.
-
-### Questions qui empêchent de compléter les parcours
-
-1. Pour la personne qui cuisine, la progression doit-elle être reprise après une interruption, ou le besoin se limite-t-il au suivi des étapes et au retour à l’étape précédente ?
+- Revenir à l’étape précédente.
 
 ## User Story Map — proposition de parcours MVP
 
@@ -363,8 +356,8 @@ Le MVP proposé cible le parcours 3, car les tâches principales fournies permet
 | Tranche | Suivre les étapes en gardant le fil de la préparation |
 |---|---|
 | **MVP proposé** | — Hors du MVP proposé |
-| **Version suivante** | Consulter les ustensiles nécessaires avant de commencer.<br>Suivre une étape à la fois.<br>Utiliser une minuterie pendant la cuisson ou le repos. |
-| **Plus tard** | Demander vocalement l’étape suivante.<br>Indiquer le nombre de portions souhaité.<br>Revenir vocalement à l’étape précédente.<br>Relire la recette lorsque la progression est perdue.<br>Reprendre directement à l’étape en cours après une interruption.  |
+| **Version suivante** | Consulter les ustensiles nécessaires avant de commencer.<br>Suivre une étape à la fois.<br>Utiliser une minuterie pendant la cuisson ou le repos.<br>Revenir à l’étape précédente.<br>Garder le téléphone déverrouillé pendant le suivi. |
+| **Plus tard** | Demander vocalement l’étape suivante.<br>Indiquer le nombre de portions souhaité. |
 
 ## Parcours minimum cohérent
 
