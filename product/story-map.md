@@ -384,7 +384,7 @@ Partage d'une recette : après la recherche, Sophie sélectionne une recette dan
 | Partager une recette avec son groupe d’amis. | **Retenir** | Sans partage, le résultat « certaines sont partagées avec son groupe » n’est pas atteint. Sophie choisit le groupe destinataire sur la fiche de la recette puis confirme le partage. |
 | Rechercher une recette selon la saison. | **Reporter** | C’est une variante de recherche; elle n’est pas nécessaire au chemin principal selon les ingrédients disponibles. |
 | Rechercher une recette selon une variante. | **Non nécessaire** | La recherche par ingrédients permet de retrouver la variante souhaitée. Aucun critère de recherche dédié à la variante n’est requis. |
-| Corriger une recette ou une variante mal saisie. | **Retenir — MVP** | Dans le parcours minimum, Sophie doit pouvoir modifier une recette pour corriger une information erronée. |
+| Corriger une recette ou une variante mal saisie. | **Retenir** | Dans le parcours minimum, Sophie doit pouvoir modifier une recette pour corriger une information erronée. |
 | Afficher un message sans résultat, permettre de modifier ou d’effacer les filtres et relancer la recherche. | **Retenir — MVP** | Le comportement est décidé : l’absence de résultat est signalée et l’utilisateur peut ajuster ses filtres puis relancer la recherche. |
 | Partager une recette dans un groupe privé. | **Reporter** | Variante de partage; le partage avec le groupe d’amis suffit au chemin nominal proposé, sous réserve que la contrainte de contrôle soit satisfaite. |
 | Partager une recette au moyen d’un lien privé avec expiration. | **Reporter** | Autre variante de partage; elle n’est pas nécessaire si le partage au groupe permet d’atteindre le résultat attendu. |
