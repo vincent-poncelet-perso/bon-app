@@ -6,6 +6,8 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 
 ### Parcours 1 — Transmettre les recettes et le savoir-faire familial
 
+>Marie, 72 ans
+
 - **Profil :** aîné ou membre de la famille qui souhaite transmettre ses recettes, son savoir-faire et les histoires qui les accompagnent (profil illustré par Marie, 72 ans).
 - **Objectif :** préserver une recette familiale et la transmettre avec son contexte aux générations suivantes.
 - **Déclencheur :** le souhait de transmettre.
@@ -21,6 +23,8 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
+> Paul, 35 ans
+
 - **Profil :** parent qui reçoit des recettes et veut les organiser et les réutiliser pour les repas familiaux (profil illustré par Paul, 35 ans); la planification peut prolonger cet usage.
 - **Objectif :** retrouver et réutiliser des recettes adaptées aux repas familiaux; la planification est un prolongement, pas l’objectif central.
 - **Déclencheur :** recevoir une recette, notamment par messagerie, ou chercher une recette à réutiliser pour un repas familial.
@@ -35,6 +39,8 @@ Cette carte reprend la [vision produit](./vision.md) et le [document de spécifi
 | Planifier un repas à partir d’une recette | Prolongement facultatif : le foyer peut intégrer à sa planification une recette déjà retrouvée et réutilisée. |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
+
+> Sophie, 28 ans
 
 - **Profil :** cuisinier amateur qui expérimente, crée des recettes et les partage (profil illustré par Sophie, 28 ans).
 - **Objectif :** retrouver et partager ses créations et leurs variantes.
@@ -62,10 +68,7 @@ L’ordre de ce parcours est proposé : le cas d’usage de Sophie énumère ces
 |---|---|
 | Suivre les étapes en gardant le fil de la préparation | La personne suit les étapes, peut revenir à l’étape précédente et garde son téléphone déverrouillé pendant le suivi. |
 
-
 ## Décomposition des activités en tâches
-
-Les tâches ci-dessous restent rattachées aux profils et aux activités déjà définis. « Documenté » signifie que la tâche est décrite dans la vision ou la spécification ; ce n’est pas une validation par observation. Les tâches sans appui direct sont marquées « Hypothèse à valider ». Les actions de l’application (par exemple l’OCR) ne sont pas présentées comme des tâches utilisateur.
 
 ### Parcours 1 — Transmettre les recettes et le savoir-faire familial
 
@@ -361,16 +364,17 @@ Le MVP proposé cible le parcours 3, car les tâches principales fournies permet
 
 ## Parcours minimum cohérent
 
-Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager ses recettes**, déjà proposé comme périmètre MVP dans cette carte. 
+Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager ses recettes**, déjà proposé comme périmètre MVP dans cette carte.
 
 - **Utilisateur :** cuisinier amateur qui expérimente et partage ses recettes (Sophie).
-- **Déclencheur décrit :** l’envie d’expérimenter ou de créer des variantes saisonnières. 
+- **Déclencheur décrit :** l’envie d’expérimenter ou de créer des variantes saisonnières.
 - **Résultat attendu :** les recettes et variantes sont conservées et retrouvables; certaines sont partagées avec son groupe d’amis.
 - **Contrainte :** le partage est contrôlé et révocable.
 
 **Parcours candidat en une ligne :** envie d’expérimenter → Ajouter une recette manuellement → Créer une variante saisonnière → Rechercher une recette selon les ingrédients disponibles → Partager une recette avec son groupe d’amis → recette retrouvée et accessible aux amis.
 
-La carte source précise que ces activités ne constituent pas nécessairement une séquence. Ce chemin est donc une proposition à vérifier, pas un enchaînement établi. Le traitement d’une recherche sans résultat est désormais défini pour le MVP : afficher un message, permettre de modifier ou d’effacer les filtres et relancer la recherche. La complétude de bout en bout n’est toutefois **pas démontrable** : après la recherche, la façon dont Sophie choisit la recette à partager n’est pas décrite. Le parcours se bloque encore à la transition entre les résultats de recherche et le partage. Aucune tâche n’est ajoutée pour combler ce manque.
+Traitement d’une recherche sans résultat : afficher un message, permettre de modifier ou d’effacer les filtres et relancer la recherche.
+La complétude de bout en bout n’est toutefois **pas démontrable** : après la recherche, la façon dont Sophie choisit la recette à partager n’est pas décrite. Le parcours se bloque encore à la transition entre les résultats de recherche et le partage. Aucune tâche n’est ajoutée pour combler ce manque.
 
 | Tâche | Décision | Justification |
 |---|---|---|
