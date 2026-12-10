@@ -374,14 +374,14 @@ Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager s
 **Parcours candidat en une ligne :** envie d’expérimenter → Ajouter une recette manuellement → Créer une variante saisonnière → Rechercher une recette selon les ingrédients disponibles → Sélectionner une recette dans les résultats, ouvrir sa fiche et choisir le groupe d’amis → Confirmer le partage → recette retrouvée et accessible aux amis.
 
 Traitement d’une recherche sans résultat : afficher un message, permettre de modifier ou d’effacer les filtres et relancer la recherche.
-La complétude de bout en bout est désormais démontrable : après la recherche, Sophie sélectionne une recette dans les résultats, ouvre sa fiche, choisit son groupe d’amis et confirme le partage.
+Partage d'une recette : après la recherche, Sophie sélectionne une recette dans les résultats, ouvre sa fiche, choisit son groupe d’amis et confirme le partage.
 
 | Tâche | Décision | Justification |
 |---|---|---|
 | Ajouter une recette manuellement. | **Retenir** | Sans recette créée, Sophie ne peut pas faire évoluer sa création, la retrouver ni la partager dans le parcours décrit. |
 | Créer une variante saisonnière. | **Retenir** | Le résultat attendu inclut les variantes. L’utilisateur choisit entre modifier sa propre recette et en créer une variante; il ne peut pas modifier la recette d’un autre auteur. Aucune relation persistante entre la variante et sa source n’est requise. |
 | Rechercher une recette selon les ingrédients disponibles. | **Retenir** | C’est la tâche principale fournie pour retrouver une recette selon le besoin décrit. |
-| Sélectionner une recette parmi les résultats de recherche. | **Retenir — MVP** | Cette étape explicite fait le lien entre la recherche et le partage. Sophie ouvre la fiche de la recette choisie avant de déclencher le partage. |
+| Sélectionner une recette parmi les résultats de recherche. | **Retenir** | Cette étape explicite fait le lien entre la recherche et le partage. Sophie ouvre la fiche de la recette choisie avant de déclencher le partage. |
 | Partager une recette avec son groupe d’amis. | **Retenir** | Sans partage, le résultat « certaines sont partagées avec son groupe » n’est pas atteint. Sophie choisit le groupe destinataire sur la fiche de la recette puis confirme le partage. |
 | Rechercher une recette selon la saison. | **Reporter** | C’est une variante de recherche; elle n’est pas nécessaire au chemin principal selon les ingrédients disponibles. |
 | Rechercher une recette selon une variante. | **À clarifier** | À retenir seulement si « retrouver les variantes » exige un critère de recherche dédié. Le résultat attendu ne précise pas comment une variante doit être retrouvée. |
