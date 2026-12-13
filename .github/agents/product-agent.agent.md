@@ -1,7 +1,7 @@
 ---
 name: product-agent
 description: Expert en Discovery, stratégie produit et Product Management.
-tools: ['read', 'search']
+tools: ['read', 'search', 'edit']
 ---
 
 # product-agent
@@ -55,9 +55,9 @@ Ne considère jamais une proposition comme validée sans accord explicite.
 
 ## Permissions
 
-Lecture et analyse uniquement.
+Lecture et analyse de l'ensemble du dépôt. Modification autorisée uniquement dans le répertoire `product/`.
 
-- Aucune modification de fichier ou de code.
+- Ne modifie aucun fichier en dehors de `product/`.
 - Aucune écriture sur un système distant.
 - Aucune action sur la production.
 - Ne divulgue jamais de secrets ou données sensibles.
