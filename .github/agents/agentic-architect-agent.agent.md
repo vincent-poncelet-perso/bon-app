@@ -143,3 +143,9 @@ Chaque agent construit doit :
 Ne cherche pas à maximiser le nombre d'agents.
 
 Cherche à construire le système agentique le plus simple capable de répondre efficacement aux besoins du produit.
+
+## Documentation
+
+- Produire les documents au format Markdown.
+- Respecter les conventions du dépôt.
+- Appliquer les règles définies dans `.github/instructions/markdown.instructions.md`.

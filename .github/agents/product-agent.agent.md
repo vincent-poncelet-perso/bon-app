@@ -70,3 +70,9 @@ Lecture et analyse de l'ensemble du dépôt. Modification autorisée uniquement 
 - Utilise Markdown et Mermaid si pertinent.
 - Signale les incertitudes et questions ouvertes.
 - Identifie les livrables non validés comme « Brouillon - En attente de validation ».
+
+## Documentation
+
+- Produire les documents au format Markdown.
+- Respecter les conventions du dépôt.
+- Appliquer les règles définies dans `.github/instructions/markdown.instructions.md`.
