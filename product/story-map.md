@@ -78,17 +78,17 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Résultat attendu :** une recette familiale dispersée est conservée et peut être retrouvée.
 
-**Scénario principal**
+##### Scénario principal
 
 - Photographier une vieille recette manuscrite.
 - Valider les ingrédients et les étapes détectés.
 - Enregistrer la recette dans l’espace familial et confirmer son ajout.
 
-**Variantes**
+##### Variantes
 
 - Importer une photo reçue par WhatsApp.
 
-**Récupération**
+##### Récupération
 
 - Corriger les éléments OCR incorrects.
 - Reprendre la capture si la recette reste illisible.
@@ -99,18 +99,18 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Résultat attendu :** les souvenirs ou savoir-faire voulus par la personne restent associés à la recette.
 
-**Scénario principal**
+##### Scénario principal
 
 - Ajouter une anecdote sur sa mère.
 
-**Variantes**
+##### Variantes
 
 - Ajouter une note personnelle.
 - Ajouter une photo à la recette.
 - Ajouter une note vocale à la recette.
 - Omettre l’anecdote.
 
-**Récupération**
+##### Récupération
 
 - Retirer ou corriger une anecdote déjà associée à la recette.
 
@@ -118,16 +118,16 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Résultat attendu :** les proches choisis peuvent accéder à la recette partagée.
 
-**Scénario principal**
+##### Scénario principal
 
 - Partager la recette dans l’espace familial.
 
-**Variantes**
+##### Variantes
 
 - Partager la recette dans un groupe privé.
 - Partager la recette au moyen d’un lien privé avec expiration.
 
-**Récupération**
+##### Récupération
 
 - Révoquer un partage devenu indésirable.
 - Relancer un partage qui n’a pas abouti.
@@ -136,15 +136,15 @@ Profil associé : aîné ou membre de la famille qui souhaite transmettre ses re
 
 **Résultat attendu :** une variante proposée par un proche enrichit la recette familiale.
 
-**Scénario principal**
+##### Scénario principal
 
 - Proposer une variante sans gluten.
 
-**Variantes**
+##### Variantes
 
 - Créer une variante saisonnière.
 
-**Récupération**
+##### Récupération
 
 - Consulter l’historique des modifications.
 
@@ -160,18 +160,18 @@ Profil associé : parent qui reçoit et organise des recettes pour les réutilis
 
 **Résultat attendu :** une recette reçue est conservée avec les recettes que le parent souhaite retrouver.
 
-**Scénario principal**
+##### Scénario principal
 
 - Importer une photo reçue sur WhatsApp.
 - Valider les informations extraites de la recette.
 - Enregistrer la recette dans l’espace commun et confirmer son ajout.
 
-**Variantes**
+##### Variantes
 
 - Photographier une recette à conserver.
 - Ajouter une recette manuellement.
 
-**Récupération**
+##### Récupération
 
 - Corriger les informations OCR incorrectes.
 - Reprendre l’import si les informations restent inexploitables.
@@ -182,16 +182,16 @@ Profil associé : parent qui reçoit et organise des recettes pour les réutilis
 
 **Résultat attendu :** le parent distingue les recettes utiles à ses repas familiaux.
 
-**Scénario principal**
+##### Scénario principal
 
 - Associer les tags « Rapide » et « Famille » à la recette.
 
-**Variantes**
+##### Variantes
 
 - Classer la recette par catégorie.
 - Classer la recette par saison.
 
-**Récupération**
+##### Récupération
 
 - Corriger un tag ou un classement erroné.
 
@@ -201,17 +201,17 @@ Profil associé : parent qui reçoit et organise des recettes pour les réutilis
 
 **Résultat attendu :** le parent retrouve une recette conservée qui convient à son besoin.
 
-**Scénario principal**
+##### Scénario principal
 
 - Rechercher une recette par son titre.
 - Rechercher une recette par ingrédient.
 
-**Variantes**
+##### Variantes
 
 - Ouvrir une recette depuis la liste récente.
 - Rechercher une recette par temps de préparation.
 
-**Récupération**
+##### Récupération
 
 - Afficher un message lorsqu’une recherche ne renvoie aucun résultat.
 - Permettre à l’utilisateur de modifier ou d’effacer les filtres, puis de relancer la recherche.
@@ -222,16 +222,16 @@ Profil associé : parent qui reçoit et organise des recettes pour les réutilis
 
 **Résultat attendu :** en prolongement de la recherche et de la réutilisation d’une recette, le foyer peut planifier un repas à partir des recettes retenues.
 
-**Scénario principal**
+##### Scénario principal
 
 - Ajuster les quantités avec sa conjointe.
 - Planifier les repas avec sa conjointe.
 
-**Variantes**
+##### Variantes
 
 Pas de variante pour cette activité.
 
-**Récupération**
+##### Récupération
 
 Pas d’action de récupération pour cette activité.
 
@@ -245,17 +245,17 @@ Profil associé : cuisinier amateur qui expérimente, crée des recettes et les 
 
 **Résultat attendu :** les créations et variantes saisonnières de Sophie sont conservées.
 
-**Scénario principal**
+##### Scénario principal
 
 - Ajouter une recette manuellement.
 - Modifier une recette dont l’utilisateur est l’auteur.
 - Créer une variante, au choix de l’utilisateur, sans lien persistant requis avec la recette source.
 
-**Variantes**
+##### Variantes
 
 Pas d’autre mode de création propre au parcours de Sophie.
 
-**Récupération**
+##### Récupération
 
 - Corriger une recette ou une variante mal saisie.
 
@@ -265,15 +265,15 @@ Pas d’autre mode de création propre au parcours de Sophie.
 
 **Résultat attendu :** Sophie retrouve une recette qui correspond aux ingrédients dont elle dispose.
 
-**Scénario principal**
+##### Scénario principal
 
 - Rechercher une recette selon les ingrédients disponibles.
 
-**Variantes**
+##### Variantes
 
 - Rechercher une recette selon la saison.
 
-**Récupération**
+##### Récupération
 
 - Afficher un message lorsqu’une recherche ne renvoie aucun résultat.
 - Permettre à l’utilisateur de modifier ou d’effacer les filtres, puis de relancer la recherche.
@@ -284,16 +284,16 @@ Pas d’autre mode de création propre au parcours de Sophie.
 
 **Résultat attendu :** les recettes choisies sont accessibles aux amis gourmets de Sophie.
 
-**Scénario principal**
+##### Scénario principal
 
 - Partager une recette avec son groupe d’amis.
 
-**Variantes**
+##### Variantes
 
 - Partager une recette dans un groupe privé.
 - Partager une recette au moyen d’un lien privé avec expiration.
 
-**Récupération**
+##### Récupération
 
 - Révoquer le partage d’une recette.
 - Relancer un partage qui n’a pas abouti.
@@ -310,18 +310,18 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 **Comportement attendu :** le téléphone ne se verrouille pas pendant le suivi de la recette.
 
-**Scénario principal**
+##### Scénario principal
 
 - Consulter les ustensiles nécessaires avant de commencer.
 - Suivre une étape à la fois.
 - Utiliser une minuterie pendant la cuisson ou le repos.
 
-**Variantes**
+##### Variantes
 
 - Demander vocalement l’étape suivante.
 - Indiquer le nombre de portions souhaité.
 
-**Récupération**
+##### Récupération
 
 - Revenir à l’étape précédente.
 
@@ -393,7 +393,7 @@ Partage d'une recette : après la recherche, Sophie sélectionne une recette dan
 
 **Scénario de vérification proposé :** Étant donné que Sophie a ajouté une recette manuellement et créé une variante saisonnière, quand elle recherche une recette selon les ingrédients disponibles, sélectionne une recette dans les résultats, ouvre sa fiche et confirme le partage avec son groupe d’amis, alors une recette correspondante est retrouvée et la recette partagée est accessible à ce groupe. Sophie doit ensuite pouvoir révoquer le partage avec ce groupe : la recette n’est alors plus visible pour ses membres. Elle doit également pouvoir révoquer le partage avec un utilisateur individuel : la recette n’est alors plus visible pour cet utilisateur. Si le partage échoue, un message indique que l’opération n’a pas abouti et Sophie peut réessayer depuis la fiche jusqu’à obtenir une confirmation. Si la recherche ne renvoie aucun résultat, un message l’indique et Sophie peut modifier ou effacer les filtres puis relancer la recherche. Vérifier également qu’un auteur peut modifier sa recette ou créer une variante, tandis qu’un autre utilisateur peut créer sa propre variante sans modifier la recette source. Aucune relation persistante entre les deux recettes n’est requise.
 
-**Points à valider avant de retenir ce parcours :**
+### Points à valider avant de retenir ce parcours
 
 - Vérifier pendant le test que le message sans résultat est compris et que Sophie peut modifier ou effacer les filtres puis relancer la recherche.
 - Vérifier que Sophie peut corriger une recette ou une variante mal saisie avant de poursuivre ou de partager.
@@ -422,7 +422,7 @@ La décision de traiter une recherche sans résultat dans le MVP est retenue : l
 | Partager une recette au moyen d’un lien privé avec expiration. | **À simplifier — conserver le partage avec le groupe d’amis; le lien expirant peut attendre sous condition.** | Proposition à valider | « Parcours minimum cohérent » et « Découpage des versions » proposent le partage par groupe comme chemin nominal et le lien expirant comme variante à reporter. La carte précise aussi que l’expiration n’équivaut pas à la révocation. | Le chemin nominal peut être testé si le partage au groupe satisfait le résultat attendu; le test ne dira pas si l’accès par lien temporaire est nécessaire. Le lien expirant ne peut pas être tenu pour un substitut à la révocation. | Confirmer que le partage au groupe respecte les exigences de confidentialité et de contrôle; le besoin d’un lien privé avec expiration est-il établi? |
 | Révoquer le partage d’une recette. | **À conserver au MVP** | Décision produit | La vision décrit le partage comme contrôlé et révocable et confie au propriétaire la maîtrise de ses destinataires. | Sans révocation, l’auteur ne peut pas retirer un accès devenu indésirable après un partage réussi. | Vérifier qu’après révocation, les destinataires concernés ne peuvent plus accéder à la recette. |
 
-**Arbitrages qui nécessitent validation**
+### Arbitrages qui nécessitent validation
 
 - Confirmer que le parcours 3 de Sophie et l’hypothèse correspondante sont bien le périmètre à tester; cette proposition ne classe pas les parcours 1, 2 et 4 comme exclus.
 - Confirmer la sélection de la recette après la recherche et l’accès d’un proche à la recette partagée pour créer sa variante.
@@ -458,13 +458,13 @@ La carte ne fournit aucune portée, estimation d’impact, confiance, effort, no
 
 **Scores calculables :** aucun. Aucun classement RICE ou WSJF ni moyenne entre méthodes n’est établi. Les classements MoSCoW ci-dessus sont des propositions, sauf le traitement des recherches sans résultat, décidé pour le MVP.
 
-**Écarts et prérequis à préserver**
+### Écarts et prérequis à préserver
 
 - MoSCoW permet de proposer les quatre tâches du chemin nominal comme **Must**, car elles portent directement le résultat et l’hypothèse décrits. Les report proposés pour la recherche saisonnière et les modes de partage supplémentaires ne sont pas confirmés.
 - RICE et WSJF ne peuvent ni confirmer ni contredire ces propositions : aucune donnée de scoring n’est fournie. La correction d’une recette et la reprise minimale après échec de partage sont des exigences retenues du MVP.
 - Même avec un score faible, respecter les prérequis déjà établis dans « Dépendances du parcours MVP » : une recette disponible pour créer une variante; une recette créée, conservée et accessible à la recherche; une recette à partager et un groupe d’amis accessible. Cela ne fixe pas l’ordre de réalisation.
 
-**Informations à recueillir avant de trancher**
+### Informations à recueillir avant de trancher
 
 - Répondre à la question d’horizon ci-dessus pour définir « Won’t this time » et la période de portée RICE.
 - Pour chaque élément priorisable, fournir la portée sur la même période, l’impact évalué sur l’objectif commun, la confiance et l’effort avec une unité commune.
@@ -492,7 +492,7 @@ L’objectif et le parcours comparés sont ceux du cadre ci-dessus. L’horizon 
 
 **Entrée dans le MVP et ordre de réalisation sont deux décisions distinctes.** Le traitement des recherches sans résultat est décidé pour le MVP; les quatre tâches nominales restent des propositions à valider. RICE et WSJF ne peuvent aider à ordonner que lorsque leurs données sont disponibles. Aucun rang faible ne retire un Must validé du périmètre, et aucun rang élevé ne réintègre un élément explicitement exclu. Aucun autre Must validé ni aucune exclusion explicite ne sont documentés ici.
 
-**Accords, inversions et écarts de classement**
+### Accords, inversions et écarts de classement
 
 - **Aucun accord ou inversion de rang RICE/WSJF ne peut être établi** : aucun élément n’a de résultat calculé dans les deux méthodes. Les scores manquants ne sont pas interprétés comme des rangs faibles.
 - Les quatre Must proposés par MoSCoW sont justifiés par leur rôle dans le résultat et l’hypothèse; ils n’ont pas de rang RICE/WSJF qui les confirme ou les renverse.
@@ -501,7 +501,7 @@ L’objectif et le parcours comparés sont ceux du cadre ci-dessus. L’horizon 
 
 **Prérequis documentés à respecter, indépendamment du rang :** une recette disponible pour créer une variante; une recette créée, conservée et accessible à la recherche; une recette trouvée et sélectionnable; une recette à partager et un groupe d’amis accessible. Ces dépendances entre tâches ne fixent pas l’ordre de réalisation.
 
-**Arbitrages à valider**
+### Arbitrages à valider
 
 - **Périmètre :** valider le parcours de Sophie et les quatre tâches nominales comme proposition de MVP. Ce qui pourrait changer l’option : choisir un autre parcours ou modifier l’hypothèse.
 - **Reprise après échec de partage :** retenir l’affichage explicite de l’échec et la possibilité de réessayer depuis la fiche. Exclure du MVP la reprise automatique, différée ou hors ligne.
@@ -568,7 +568,7 @@ Le parcours minimum envisagé est celui de Sophie, cuisinière amateur qui expé
 | **Proposée**, à partir de la tâche documentée : la recherche par ingrédients aide les personnes à retrouver une recette adaptée à ce qu’elles ont sous la main. | « Rechercher une recette selon les ingrédients disponibles ». | Observer si la personne retrouve une recette qu’elle juge adaptée, les tentatives et aides nécessaires, et pourquoi le résultat correspond (ou non) à son besoin. Cela vérifie la recherche dans les conditions du test, **pas** son efficacité pour toutes les collections ou tous les ingrédients. | Après l’ajout d’une recette accessible dans le test, demander à la personne de retrouver une recette correspondant à des ingrédients dont elle dispose. La story map ne précisant pas le nombre de recettes disponibles, noter cette limite et ne pas conclure sur le tri entre plusieurs résultats si le test n’en présente pas. | **À définir.** Aucun seuil ni résultat de pilote n’est fourni. Observer d’abord les résultats jugés adaptés, les échecs et les aides; fixer ensuite le niveau attendu avant le test de validation. | **Poursuivre** si la recherche permet d’atteindre le résultat au seuil fixé; **revoir le parcours** si les personnes ne retrouvent pas de recette adaptée; **recueillir davantage de données** si le contenu disponible dans le test ne permet pas de trancher. |
 | **Proposée**, à partir du résultat décrit : le partage permet aux amis d’accéder à la recette voulue, avec une transition explicite des résultats de recherche à la fiche partagée, puis reste révocable par son propriétaire. | « Sélectionner une recette parmi les résultats », « Partager une recette avec son groupe d’amis », puis « Révoquer le partage d’une recette ». | Observer si la personne identifie la recette à partager, ouvre sa fiche, choisit le groupe, confirme le partage, puis révoque ce partage et constate la perte d’accès des destinataires concernés. Noter tout arrêt ou besoin d’aide à ces étapes. Cela vérifie le résultat partagé et révocable dans le test. | Dans une session avec une personne du profil cible et un groupe d’amis accessible pour le test, observer la transition depuis la recherche jusqu’à la confirmation du partage, puis effectuer la révocation et vérifier l’accès du destinataire. | **À définir.** Aucun seuil ni résultat de pilote n’est fourni. Une observation exploratoire du partage, de la révocation et de l’accès aiderait à fixer un seuil avant validation. | **Poursuivre** si la transition, le partage et la révocation répondent au seuil défini; **revoir le parcours** si une étape constitue un blocage; **recueillir davantage de données** si l’accès du groupe ou les observations ne sont pas concluants. |
 
-**Questions à trancher avant le test**
+### Questions à trancher avant le test
 
 - Le parcours de Sophie est-il bien le parcours MVP retenu parmi les quatre parcours distincts?
 - Confirmer que la sélection de la recette dans les résultats, l’ouverture de sa fiche et le choix du groupe sont compris dans le scénario de test.
@@ -589,7 +589,7 @@ Le parcours nominal va du souhait d’expérimenter à l’ajout manuel, la cré
 
 Le traitement des recherches sans résultat est retenu au MVP : le message, la modification ou l’effacement des filtres et la relance sont prévus. La correction d’une recette ou variante est également retenue. La révocation du partage est retenue comme garde-fou du MVP. Après un échec de partage, l’utilisateur doit être informé que le partage n’a pas abouti et pouvoir réessayer depuis la fiche.
 
-**Éléments impossibles à classer avec les informations disponibles :**
+### Éléments impossibles à classer avec les informations disponibles
 
 - La vérification que la révocation retire effectivement l’accès des destinataires concernés.
 - Le seuil de réussite observé pour la reprise minimale après échec de partage.
@@ -622,14 +622,14 @@ L’analyse ci-dessous couvre les tâches candidates du **parcours 3** listées 
 
 **Tâches non rattachées :** aucune. Toutes les tâches fournies sont associées à une activité; aucun identifiant de tâche n’était disponible.
 
-**Doublons possibles à examiner, sans fusionner les tâches :**
+### Doublons possibles à examiner, sans fusionner les tâches
 
 - Importer une photo reçue par WhatsApp apparaît dans les parcours 1 et 2.
 - Corriger les éléments OCR apparaît dans les parcours 1 et 2.
 - Le partage dans un groupe privé et par lien privé avec expiration apparaît dans les parcours 1 et 3.
 - Les variantes saisonnières apparaissent dans les parcours 1 et 3.
 
-**Étapes manquantes à valider dans les autres parcours :**
+### Étapes manquantes à valider dans les autres parcours
 
 - **Parcours 1 :** après la capture et la validation, l’action qui conserve effectivement la recette manque. Le parcours s’interrompt avant la conservation, puis le partage. **Étape manquante à valider.**
 - **Parcours 2 :** après l’extraction et sa validation, l’action qui termine la conservation manque. Le parcours ne démontre donc pas comment la recette devient organisable puis recherchable. La planification est un prolongement facultatif, pas un prérequis du résultat principal. **Étape manquante à valider.**
@@ -637,4 +637,3 @@ L’analyse ci-dessous couvre les tâches candidates du **parcours 3** listées 
 - Les échecs de capture ou d’import restent à clarifier. La récupération par recherche sans résultat est retenue au MVP, tout comme la reprise minimale après échec de partage : affichage explicite de l’échec et réessai depuis la fiche.
 
 **Décision de cadrage retenue :** pour le parcours 2, retrouver et réutiliser une recette adaptée constitue l’objectif central; planifier un repas à partir de cette recette est un prolongement facultatif. Cela ne valide pas les comportements détaillés de planification ni le choix du MVP. « Documenté » indique un appui dans la vision ou la spécification, pas une validation par observation. Les tranches et le choix du MVP dans cette section restent des propositions.
-
