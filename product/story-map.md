@@ -425,18 +425,18 @@ Ces limites ne retirent aucune exigence de contrôle, de confidentialité ou de 
 
 | Élément | MoSCoW et justification |
 |---|---|
-| Ajouter une recette manuellement. | **Must — proposition à valider.** Sans recette créée, l’hypothèse de création, recherche et partage ne peut pas être testée comme décrite. |
-| Créer une variante saisonnière. | **Must — proposition à valider.** La variante figure dans le résultat et l’hypothèse proposés; sans elle, cette partie ne serait pas testée. |
-| Rechercher une recette selon les ingrédients disponibles. | **Must — proposition à valider.** Sans cette recherche, le résultat « retrouver une recette adaptée » n’est pas testable. |
-| Sélectionner une recette parmi les résultats de recherche. | **Must — proposition à valider.** Sans cette étape, le passage entre recherche et partage n’est pas démontré. |
-| Partager une recette avec son groupe d’amis. | **Must — proposition à valider.** Sans partage, le groupe n’accède pas au résultat attendu; la sélection préalable est désormais décrite. |
-| Rechercher une recette selon la saison. | **Won’t this time — report proposé, statut « À valider »; pas une exclusion du produit.** La carte propose cette variante pour une version ultérieure; le chemin nominal utilise les ingrédients. |
-| Corriger une recette ou une variante mal saisie. | **Must — décision retenue pour le MVP.** |
-| Afficher un message sans résultat, permettre de modifier ou d’effacer les filtres et relancer la recherche. | **Must — décision retenue pour le MVP.** |
-| Relancer un partage qui n’a pas abouti. | **Must — décision retenue pour le MVP.** Après échec explicite, l’utilisateur doit être informé et pouvoir réessayer depuis la fiche. |
-| Partager une recette dans un groupe privé. | **Won’t this time — report proposé, statut « À valider »**, si le partage avec le groupe d’amis répond aux exigences de contrôle et de confidentialité. |
-| Partager une recette au moyen d’un lien privé avec expiration. | **Won’t this time — report proposé, statut « À valider »**, si le partage avec le groupe répond aux exigences; cela ne remplace pas la révocabilité. |
-| Révoquer le partage d’une recette. | **Must — décision retenue pour le MVP.** La vision exige un partage contrôlé et révocable. |
+| Ajouter une recette manuellement. | **Must.** Sans recette créée, l’hypothèse de création, recherche et partage ne peut pas être testée comme décrite. |
+| Créer une variante saisonnière. | **Must.** La variante figure dans le résultat et l’hypothèse proposés; sans elle, cette partie ne serait pas testée. |
+| Rechercher une recette selon les ingrédients disponibles. | **Must.** Sans cette recherche, le résultat « retrouver une recette adaptée » n’est pas testable. |
+| Sélectionner une recette parmi les résultats de recherche. | **Must.** Sans cette étape, le passage entre recherche et partage n’est pas démontré. |
+| Partager une recette avec son groupe d’amis. | **Must.** Sans partage, le groupe n’accède pas au résultat attendu; la sélection préalable est désormais décrite. |
+| Rechercher une recette selon la saison. | **Won’t this time.** La carte propose cette variante pour une version ultérieure; le chemin nominal utilise les ingrédients. |
+| Corriger une recette ou une variante mal saisie. | **Must.** |
+| Afficher un message sans résultat, permettre de modifier ou d’effacer les filtres et relancer la recherche. | **Must.** |
+| Relancer un partage qui n’a pas abouti. | **Must.** Après échec explicite, l’utilisateur doit être informé et pouvoir réessayer depuis la fiche. |
+| Partager une recette dans un groupe privé. | **Won’t this time**, si le partage avec le groupe d’amis répond aux exigences de contrôle et de confidentialité. |
+| Partager une recette au moyen d’un lien privé avec expiration. | **Won’t this time**, si le partage avec le groupe répond aux exigences; cela ne remplace pas la révocabilité. |
+| Révoquer le partage d’une recette. | **Must.** La vision exige un partage contrôlé et révocable. |
 
 **Scores calculables :** aucun. Aucun classement RICE ou WSJF ni moyenne entre méthodes n’est établi. Les classements MoSCoW ci-dessus sont des propositions, sauf le traitement des recherches sans résultat, décidé pour le MVP.
 
