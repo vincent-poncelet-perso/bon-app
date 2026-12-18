@@ -204,11 +204,11 @@ Profil associé : parent qui reçoit et organise des recettes pour les réutilis
 ##### Scénario principal
 
 - Rechercher une recette par son titre.
-- Rechercher une recette par ingrédient.
 
 ##### Variantes
 
 - Ouvrir une recette depuis la liste récente.
+- Rechercher une recette par ingrédient.
 - Rechercher une recette par temps de préparation.
 
 ##### Récupération
@@ -327,113 +327,126 @@ Profil associé : personne qui suit une recette pendant qu’elle cuisine. La vi
 
 ## User Story Map — proposition de parcours MVP
 
-Le MVP proposé cible le parcours 3, car les tâches principales fournies permettent d’esquisser le chemin le plus direct.
+Cette proposition aligne le MVP sur les objectifs de conservation, de recherche et de
+transmission de la [vision produit](./vision.md). Elle remplace le parcours de Sophie comme
+proposition de MVP. Le détail des fonctionnalités reste à valider par le Product Owner.
 
 ### Parcours 1 — Transmettre les recettes et le savoir-faire familial
 
-| Tranche | Rassembler une recette familiale dans un espace durable | Documenter l’histoire et le savoir-faire associés à la recette | Transmettre la recette à ses proches | Faire évoluer la recette en famille |
+| Tranche | Rassembler une recette familiale | Documenter son contexte | Transmettre aux proches | Faire évoluer en famille |
 |---|---|---|---|---|
-| **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
-| **Version suivante** | Photographier une vieille recette manuscrite.<br>Valider les ingrédients et les étapes détectés.<br>Enregistrer la recette dans l’espace familial et confirmer son ajout.  | Ajouter une anecdote sur sa mère. | Partager la recette dans l’espace familial. | Proposer une variante sans gluten. |
-| **Plus tard** | Importer une photo reçue par WhatsApp.<br>Corriger les éléments OCR incorrects.<br>Reprendre la capture si la recette reste illisible.<br>Saisir manuellement les informations essentielles de la recette photographiée si l’OCR échoue.<br>Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.  | Ajouter une note personnelle.<br>Ajouter une photo à la recette.<br>Ajouter une note vocale à la recette.<br>Omettre l’anecdote.<br>Retirer ou corriger une anecdote déjà associée à la recette.  | Partager la recette dans un groupe privé.<br>Partager la recette au moyen d’un lien privé avec expiration.  | Créer une variante saisonnière.<br>Consulter l’historique des modifications. |
+| **MVP proposé** | Ajouter manuellement une recette, la conserver dans un espace privé et pouvoir l’ouvrir. | Proposer un champ de note textuelle facultatif. | Partager avec tout l’espace familial. Tous ses membres peuvent consulter la recette sans modifier l’original. Le propriétaire gère les membres ; l’invitation doit être acceptée pour accéder à l’espace. | Hors du périmètre initial. |
+| **Version suivante** | Photographier une recette manuscrite et valider les informations détectées. | Corriger ou retirer une note associée à la recette. | Réexaminer le partage individuel par invitation après définition de ses règles de révocation. | Créer une variante sans modifier l’original. |
+| **Plus tard** | Import WhatsApp, reprise OCR, saisie de secours et brouillon de capture. | Ajouter une photo ou une note vocale. | Lien privé avec expiration. | Variantes saisonnières et historique des modifications. |
 
 ### Parcours 2 — Retrouver des recettes pour organiser les repas
 
-| Tranche | Rassembler ses recettes dans un espace commun | Organiser les recettes pour préparer les repas | Retrouver une recette adaptée au besoin du moment | Planifier un repas à partir d’une recette |
+| Tranche | Rassembler ses recettes | Organiser les recettes | Retrouver et consulter | Planifier un repas |
 |---|---|---|---|---|
-| **MVP proposé** | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé | — Hors du MVP proposé |
-| **Version suivante** | Importer une photo reçue sur WhatsApp.<br>Valider les informations extraites de la recette.<br>Enregistrer la recette dans l’espace commun et confirmer son ajout. | Associer les tags « Rapide » et « Famille » à la recette. | Rechercher une recette par son titre.<br>Rechercher une recette par ingrédient.<br>Afficher un message sans résultat, modifier ou effacer les filtres, puis relancer la recherche. | Prolongement facultatif, après la recherche et la réutilisation : ajuster les quantités avec sa conjointe.<br>Planifier les repas avec sa conjointe. |
-| **Plus tard** | Photographier une recette à conserver.<br>Ajouter une recette manuellement.<br>Corriger les informations OCR incorrectes.<br>Reprendre l’import si les informations restent inexploitables.<br>Compléter manuellement les champs essentiels de la recette importée si l’OCR échoue.<br>Conserver la photo et les informations déjà saisies comme brouillon pour reprendre plus tard.  | Classer la recette par catégorie.<br>Classer la recette par saison.<br>Corriger un tag ou un classement erroné.  | Ouvrir une recette depuis la liste récente.<br>Rechercher une recette par temps de préparation.  | — Aucune variante ni récupération décrite dans la source. |
+| **MVP proposé** | Utiliser le même espace de conservation que le parcours 1. | Hors du périmètre initial. | Réunir dans une liste les recettes privées de la personne et celles de l’espace familial, en distinguant clairement leur origine. Ouvrir une recette depuis cette liste ou la rechercher par titre. | Hors du périmètre initial. |
+| **Version suivante** | Importer une photo et valider les informations extraites. | Associer des tags ou catégories. | Rechercher par ingrédient ou temps de préparation et améliorer les filtres. | Ajuster les quantités et planifier des repas. |
+| **Plus tard** | OCR avec correction, saisie de secours et brouillon. | Classer par saison. | — | — |
 
 ### Parcours 3 — Créer, faire évoluer et partager ses recettes
 
-| Tranche | Créer et faire évoluer ses recettes | Retrouver une recette selon les ingrédients disponibles | Partager certaines recettes avec son groupe |
+| Tranche | Créer et faire évoluer | Retrouver par ingrédients | Partager avec son groupe |
 |---|---|---|---|
-| **MVP proposé** | Voir les tâches retenues dans « Parcours minimum cohérent ». | Voir les tâches retenues dans « Parcours minimum cohérent ». | Voir les tâches retenues dans « Parcours minimum cohérent ». |
-| **Version suivante** | — | — | — |
-| **Plus tard** | — | Rechercher une recette selon la saison. | Partager une recette dans un groupe privé.<br>Partager une recette au moyen d’un lien privé avec expiration. |
+| **MVP proposé** | Hors du périmètre initial. | Hors du périmètre initial. | Hors du périmètre initial. |
+| **Version suivante** | Réexaminer après validation du besoin de variantes. | Réexaminer la recherche avancée. | Réexaminer les groupes d’amis et les modes de partage supplémentaires. |
+| **Plus tard** | Variantes structurées et saisonnières. | Recherche selon la saison. | Lien privé avec expiration, si nécessaire. |
 
 ### Parcours 4 — Garder le fil pendant la préparation
 
-| Tranche | Suivre les étapes en gardant le fil de la préparation |
+| Tranche | Suivre les étapes |
 |---|---|
-| **MVP proposé** | — Hors du MVP proposé |
-| **Version suivante** | Consulter les ustensiles nécessaires avant de commencer.<br>Suivre une étape à la fois.<br>Utiliser une minuterie pendant la cuisson ou le repos.<br>Revenir à l’étape précédente.<br>Garder le téléphone déverrouillé pendant le suivi. |
-| **Plus tard** | Demander vocalement l’étape suivante.<br>Indiquer le nombre de portions souhaité. |
+| **MVP proposé** | Hors du périmètre initial. |
+| **Version suivante** | Suivre une étape à la fois, revenir en arrière et utiliser une minuterie. |
+| **Plus tard** | Commandes vocales et ajustement du nombre de portions. |
 
 ## Parcours minimum cohérent
 
-Cette analyse porte sur le **parcours 3 — Créer, faire évoluer et partager ses recettes**, déjà proposé comme périmètre MVP dans cette carte.
+Cette proposition couvre le besoin familial de conserver une recette, la retrouver et la
+transmettre avec un accès contrôlé. Elle combine les parcours 1 et 2, conformément à la vision.
 
-- **Utilisateur :** cuisinier amateur qui expérimente et partage ses recettes (Sophie).
-- **Déclencheur décrit :** l’envie d’expérimenter ou de créer des variantes saisonnières.
-- **Résultat attendu :** les recettes et variantes sont conservées et retrouvables; certaines sont partagées avec son groupe d’amis.
-- **Contrainte :** le partage est contrôlé et révocable.
+- **Utilisateur principal :** membre d’une famille qui conserve et partage une recette.
+- **Destinataire :** proche qui reçoit l’accès et consulte la recette.
+- **Déclencheur :** volonté de préserver une recette et de la rendre accessible à un proche.
+- **Résultat attendu :** le propriétaire retrouve sa recette et le destinataire désigné peut la
+  consulter sans pouvoir modifier l’original.
 
-**Parcours candidat en une ligne :** envie d’expérimenter → Ajouter une recette manuellement → Créer une variante saisonnière → Rechercher une recette selon les ingrédients disponibles → Sélectionner une recette dans les résultats, ouvrir sa fiche et choisir le groupe d’amis → Confirmer le partage → recette retrouvée et accessible aux amis.
+**Parcours candidat :** ajouter manuellement une recette privée → la retrouver dans une liste ou par une
+recherche simple → la consulter → partager explicitement avec tout l’espace familial → ses membres
+ouvrent et consultent la recette sans la modifier → le propriétaire peut révoquer le partage pour
+tous les membres.
 
-Traitement d’une recherche sans résultat : afficher un message, permettre de modifier ou d’effacer les filtres et relancer la recherche.
-Partage d'une recette : après la recherche, Sophie sélectionne une recette dans les résultats, ouvre sa fiche, choisit son groupe d’amis et confirme le partage.
-
-| Tâche | Décision | Justification |
+| Tâche | Priorité proposée | Justification |
 |---|---|---|
-| Ajouter une recette manuellement. | **Retenir** | Sans recette créée, Sophie ne peut pas faire évoluer sa création, la retrouver ni la partager dans le parcours décrit. |
-| Créer une variante saisonnière. | **Retenir** | Le résultat attendu inclut les variantes. L’utilisateur choisit entre modifier sa propre recette et en créer une variante; il ne peut pas modifier la recette d’un autre auteur. Aucune relation persistante entre la variante et sa source n’est requise. |
-| Rechercher une recette selon les ingrédients disponibles. | **Retenir** | C’est la tâche principale fournie pour retrouver une recette selon le besoin décrit. |
-| Sélectionner une recette parmi les résultats de recherche. | **Retenir** | Cette étape explicite fait le lien entre la recherche et le partage. Sophie ouvre la fiche de la recette choisie avant de déclencher le partage. |
-| Partager une recette avec son groupe d’amis. | **Retenir** | Sans partage, le résultat « certaines sont partagées avec son groupe » n’est pas atteint. Sophie choisit le groupe destinataire sur la fiche de la recette puis confirme le partage. |
-| Rechercher une recette selon la saison. | **Reporter** | C’est une variante de recherche; elle n’est pas nécessaire au chemin principal selon les ingrédients disponibles. |
-| Rechercher une recette selon une variante. | **Non nécessaire** | La recherche par ingrédients permet de retrouver la variante souhaitée. Aucun critère de recherche dédié à la variante n’est requis. |
-| Corriger une recette ou une variante mal saisie. | **Retenir** | Dans le parcours minimum, Sophie doit pouvoir modifier une recette pour corriger une information erronée. |
-| Afficher un message sans résultat, permettre de modifier ou d’effacer les filtres et relancer la recherche. | **Retenir** | L’absence de résultat est signalée et l’utilisateur peut ajuster ses filtres puis relancer la recherche. |
-| Partager une recette dans un groupe privé. | **Reporter** | Variante de partage; le partage avec le groupe d’amis suffit au chemin nominal proposé, sous réserve que la contrainte de contrôle soit satisfaite. |
-| Partager une recette au moyen d’un lien privé avec expiration. | **Reporter** | Autre variante de partage; elle n’est pas nécessaire si le partage au groupe permet d’atteindre le résultat attendu. |
-| Révoquer le partage d’une recette. | **Retenir** | La vision décrit explicitement le partage comme contrôlé et révocable. L’auteur doit pouvoir retirer un partage existant. |
-| Relancer un partage qui n’a pas abouti. | **Retenir** | Après un échec explicite, afficher que le partage n’a pas abouti, expliquer succinctement la situation et permettre de réessayer depuis la fiche de la recette. |
+| Ajouter manuellement une recette et la conserver dans un espace privé. | **Must** | C’est le point de départ des objectifs de conservation et de transmission. |
+| Ouvrir une recette conservée. | **Must** | Le propriétaire et le destinataire doivent pouvoir consulter le contenu autorisé. |
+| Réunir les recettes privées et familiales dans une liste qui distingue leur origine. | **Must** | La personne retrouve ses recettes et identifie celles de l’espace familial. |
+| Retrouver par titre une recette privée ou partagée avec l’espace familial. | **Must** | La recherche par titre couvre les deux origines de recettes de la liste. |
+| Partager avec tout l’espace familial. | **Must** | Le propriétaire choisit explicitement le partage ; tous les membres de l’espace y ont accès. |
+| Permettre au propriétaire d’ajouter et retirer des membres de l’espace familial. | **Must** | Le propriétaire contrôle qui peut accéder aux recettes partagées avec l’espace. |
+| Empêcher le destinataire de modifier la recette originale. | **Must** | La vision indique qu’un destinataire ne peut pas modifier la recette privée du propriétaire. |
+| Révoquer le partage avec l’espace familial pour tous ses membres. | **Must** | Le propriétaire garde le contrôle du partage familial. |
+| Proposer une note textuelle facultative. | **Must** | Le contexte contribue à la transmission, mais son ajout par le propriétaire reste facultatif. |
+| Importer par OCR, ajouter des médias ou créer des variantes structurées. | **Won’t this time** | Ces capacités ne sont pas nécessaires pour valider la conservation, la recherche simple et le partage contrôlé. |
+| Planifier des repas ou suivre la préparation. | **Won’t this time** | Ces parcours ne sont pas nécessaires pour tester les objectifs MVP retenus. |
 
-**Scénario de vérification proposé :**
+### Critères d’acceptation proposés
 
-Étant donné que Sophie a ajouté une recette manuellement et créé une variante saisonnière :
+- À la création manuelle, le nom et les étapes de préparation sont obligatoires. Aucun champ
+  d’ingrédients n’est prévu dans la saisie MVP.
+- Le propriétaire peut ajouter une note textuelle facultative à la recette.
+- L’absence de note n’empêche pas l’enregistrement ni le partage de la recette.
+- Une recette nouvellement conservée est privée par défaut.
+- Le propriétaire peut ouvrir une recette qu’il a conservée.
+- La liste de recettes réunit les recettes privées de la personne et celles partagées avec
+  l’espace familial.
+- La personne peut identifier clairement l’origine de chaque recette dans cette liste.
+- La recherche par titre porte sur ses recettes privées et celles partagées avec l’espace familial.
+- La personne peut aussi ouvrir une recette directement depuis la liste.
+- Le propriétaire choisit explicitement de partager la recette avec l’espace familial.
+- Seul le propriétaire de l’espace familial peut y ajouter ou retirer des membres.
+- Un nouveau membre doit accepter son invitation avant d’accéder à l’espace familial.
+- Après acceptation, il peut consulter les recettes déjà partagées avec l’espace.
+- Le retrait d’un membre lui supprime l’accès aux recettes partagées avec l’espace familial.
+- Une recette partagée avec l’espace familial est accessible à tous ses membres.
+- La révocation du partage avec l’espace familial retire l’accès à tous ses membres.
+- Le MVP ne propose pas de partage individuel par invitation.
+- Seuls les destinataires autorisés peuvent consulter la recette partagée.
+- Un destinataire ne peut pas modifier la recette originale.
+- Un échec de partage est signalé sans laisser croire que le partage a réussi.
+- Une anecdote ou note textuelle peut être absente sans empêcher l’enregistrement ni le partage.
 
-1. Elle corrige une recette ou une variante mal saisie si nécessaire.
-2. Elle recherche une recette selon les ingrédients disponibles.
-3. Si aucun résultat n’est trouvé :
-   - un message clair lui indique l’absence de résultat ;
-   - elle peut modifier ou effacer les filtres ;
-   - elle relance la recherche jusqu’à obtenir une recette adaptée.
-4. Elle sélectionne une recette, ouvre sa fiche et la partage avec son groupe d’amis.
-5. Si le partage échoue :
-   - elle comprend que l’opération n’a pas abouti ;
-   - elle peut réessayer depuis la fiche ;
-   - elle obtient une confirmation en cas de succès.
-6. En cas de succès, les membres du groupe peuvent accéder à la recette.
-7. Sophie peut révoquer le partage avec le groupe ou avec un utilisateur individuel ; les destinataires concernés perdent alors l’accès.
+### Mesure du résultat
 
-L’auteur peut modifier sa recette ou sa variante. Un autre utilisateur peut créer sa propre variante sans modifier la recette source. Aucun lien persistant entre les deux recettes n’est requis.
+Reprendre les indicateurs de la vision sans fixer de nouveaux seuils dans cette carte :
 
-## Limites volontaires du MVP
+- suivre séparément la part des recettes partagées et celle des recettes enrichies ;
+- mesurer l’ajout et la consultation des recettes ;
+- compléter ces mesures par la réussite d’une tâche de recherche ;
+- vérifier les droits d’accès et le respect de la confidentialité.
 
-Cette analyse porte uniquement sur le parcours 3 de Sophie : conserver une création et sa variante, retrouver une recette adaptée aux ingrédients disponibles, puis la partager avec son groupe.
+## Limites et décisions à confirmer
 
-Cette proposition n’est pas une décision définitive. Les parcours 1, 2 et 4 ne sont ni retenus comme MVP ni déclarés exclus du produit.
+Cette carte adopte l’orientation MVP validée : conservation et partage contrôlé des recettes
+familiales. Le détail fonctionnel reste une proposition en attente de validation.
 
-Au sein du parcours 3, la recherche sans résultat, la correction d’une recette ou variante, la révocation et la reprise après échec de partage restent incluses dans l’hypothèse. Les modes de partage supplémentaires peuvent être réexaminés ultérieurement.
+Avant de transformer cette carte en backlog, le Product Owner doit confirmer :
 
-Ces limites ne retirent aucune exigence de contrôle, de confidentialité ou de révocation.
+- avant d’ajouter le partage individuel dans une version ultérieure, comment le rendre révocable
+  conformément à la [vision produit](./vision.md) ;
 
 ## Priorisation du MVP
 
 | Élément | MoSCoW et justification |
 |---|---|
-| Ajouter une recette manuellement. | **Must.** Sans recette créée, l’hypothèse de création, recherche et partage ne peut pas être testée comme décrite. |
-| Créer une variante saisonnière. | **Must.** La variante figure dans le résultat et l’hypothèse proposés; sans elle, cette partie ne serait pas testée. |
-| Rechercher une recette selon les ingrédients disponibles. | **Must.** Sans cette recherche, le résultat « retrouver une recette adaptée » n’est pas testable. |
-| Sélectionner une recette parmi les résultats de recherche. | **Must.** Sans cette étape, le passage entre recherche et partage n’est pas démontré. |
-| Partager une recette avec son groupe d’amis. | **Must.** Sans partage, le groupe n’accède pas au résultat attendu; la sélection préalable est désormais décrite. |
-| Rechercher une recette selon la saison. | **Won’t this time.** La carte propose cette variante pour une version ultérieure; le chemin nominal utilise les ingrédients. |
-| Corriger une recette ou une variante mal saisie. | **Must.** |
-| Afficher un message sans résultat, permettre de modifier ou d’effacer les filtres et relancer la recherche. | **Must.** |
-| Relancer un partage qui n’a pas abouti. | **Must.** Après échec explicite, l’utilisateur doit être informé et pouvoir réessayer depuis la fiche. |
-| Partager une recette dans un groupe privé. | **Won’t this time**, si le partage avec le groupe d’amis répond aux exigences de contrôle et de confidentialité. |
-| Partager une recette au moyen d’un lien privé avec expiration. | **Won’t this time**, si le partage avec le groupe répond aux exigences; cela ne remplace pas la révocabilité. |
-| Révoquer le partage d’une recette. | **Must.** La vision exige un partage contrôlé et révocable. |
+| Ajouter manuellement, conserver et ouvrir une recette privée. | **Must.** Couvre le point de départ de la vision. L’ajout manuel est le seul mode de saisie du MVP. |
+| Parcourir les recettes privées et familiales, ou les rechercher par titre. | **Must.** La liste distingue les origines et la recherche couvre les deux. |
+| Partager avec tout l’espace familial. | **Must.** Permet de tester la transmission avec un périmètre contrôlé par le propriétaire. |
+| Consulter la recette partagée sans modifier l’original. | **Must.** Assure l’accès attendu tout en protégeant les droits du propriétaire. |
+| Révoquer le partage familial pour tous ses membres et appliquer immédiatement le refus de consultation. | **Must.** Le propriétaire garde le contrôle du partage familial. |
+| Signaler les échecs de partage sans confirmation trompeuse. | **Must.** Rend le résultat de l’action compréhensible et permet une reprise appropriée. |
+| Proposer une note textuelle facultative liée à la recette. | **Must.** Permet de transmettre son contexte ; le propriétaire peut ne pas la renseigner. |
+| OCR, médias, variantes structurées, planification et accompagnement en cuisine. | **Won’t this time.** À réexaminer après validation des besoins MVP. |

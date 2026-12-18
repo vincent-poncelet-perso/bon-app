@@ -46,7 +46,9 @@ Rassembler les recettes et les histoires qui les rendent uniques, pour que chaqu
 
 ### 2. Aider les familles à retrouver leurs recettes conservées (MVP)
 
-- **Résultat recherché :** augmenter la part des membres qui peuvent retrouver et consulter une recette conservée dans leur espace familial (ouverture directe depuis une liste récente, consultation et recherche simple sur le titre ou les ingrédients).
+- **Résultat recherché :** augmenter la part des membres qui peuvent retrouver et consulter une
+  recette conservée dans leur espace familial, depuis une liste récente ou par recherche sur le
+  titre. La recherche par ingrédient est reportée à une version ultérieure.
 - **Bénéficiaire :** personnes qui conservent ou veulent refaire des recettes, et familles qui souhaitent les rassembler.
 - **Indicateur :** part des personnes ou familles actives ayant ajouté une recette consultable et l’ayant relue ; compléter par la réussite d’une tâche de recherche.
 - **Cible :** 10 recettes ajoutées au premier mois après inscription et au moins une recette lue par mois.
